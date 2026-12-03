@@ -67,7 +67,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-03T16:42:30+01:00",
-          "fin": ""
+          "fin": "2026-12-03T16:46:00+01:00"
         }
       ],
       "attentes": [
@@ -85,6 +85,11 @@
           "pour": "images Grok",
           "debut": "2026-12-03T15:32:41+01:00",
           "fin": "2026-12-03T15:35:00+01:00"
+        },
+        {
+          "pour": "validation et mise en ligne par l'utilisateur, audit complet",
+          "debut": "2026-12-03T16:46:00+01:00",
+          "fin": "2026-12-03T17:10:00+01:00"
         }
       ],
       "allersRetours": 1,
@@ -100,10 +105,10 @@
       },
       "wouhaou": null,
       "audit": {
-        "niveau": "standard + passe des formats (complet : fichiers, mesures, écran) + relances ciblées",
+        "niveau": "standard + passe des formats + relances ciblées, puis audit complet de la version validée (0 échec, Safari non lancé)",
         "echecsPremierPassage": 15,
-        "passes": 5,
-        "minutesDePasses": 38,
+        "passes": 6,
+        "minutesDePasses": 61,
         "relances": 4,
         "corrections": [
           "contrastes (étoiles des avis, mention des données, bouton contour sur photo, titre de la 404)",
@@ -119,7 +124,7 @@
         ]
       },
       "effetsRetires": [],
-      "notes": "Direction A Nuit électrique. Marchés de Noël affichés en 2026 (année déduite). Livre d'or vidéo au prix de l'affiche (99 € + 49 €). Le reste de l'accueil et le moment ont été construits ensemble (15:32-15:46) : le temps du moment est estimé à 10 min."
+      "notes": "Direction A Nuit électrique. Marchés de Noël affichés en 2026 (année déduite). Livre d'or vidéo au prix de l'affiche (99 € + 49 €). Le reste de l'accueil et le moment ont été construits ensemble (15:32-15:46) : le temps du moment est estimé à 10 min. Validée par l'utilisateur le 3 décembre 2026 (note wouhaou pas encore donnée : il n'avait pas encore vu la maquette en ligne)."
     }
   ]
 }

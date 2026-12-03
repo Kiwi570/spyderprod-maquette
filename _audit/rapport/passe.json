@@ -1,16 +1,13 @@
 {
- "id": "20261203-154114-complet-cible-partiel",
- "date": "2026-12-03T15:42:20.098Z",
+ "id": "20261203-154719-complet",
+ "date": "2026-12-03T16:09:13.625Z",
  "niveau": "complet",
- "pages": "/animations",
- "etapes": [
-  "fichiers",
-  "mesures"
- ],
+ "pages": "toutes",
+ "etapes": "toutes",
  "version": "1",
  "echecs": 0,
- "aRegarder": 2,
- "nonLances": 0,
+ "aRegarder": 16,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

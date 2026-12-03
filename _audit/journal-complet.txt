@@ -1,0 +1,46 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 34 s
+… mesures
+  14/234
+  43/234
+  72/234
+  91/234
+  119/234
+  142/234
+  165/234
+  189/234
+  209/234
+  fait en 299 s
+… mesures:balayage
+  fait en 48 s
+… films
+  fait en 139 s
+… bords
+  fait en 63 s
+… parcours:intro
+  fait en 61 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 135 s
+… parcours:hauteur
+  fait en 41 s
+… parcours:projet
+  fait en 16 s
+… ecran
+  fait en 14 s
+… fluidite
+  fait en 182 s
+… mouvement
+  fait en 115 s
+… vitesse
+  fait en 19 s
+… captures
+  fait en 143 s
+… safari
+  fait en 0 s
+
+Échecs : 0 · À regarder : 16 · Non lancé : 1
+Rapport : /home/claude/spyderprod/spyderprod-maquette/_audit/rapport/rapport.md (passe 20261203-154719-complet)
