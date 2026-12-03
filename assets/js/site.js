@@ -2,8 +2,8 @@
    les mesures et la bibliothèque d'effets. Ici : les étincelles froides (WebGL), le quiz à la zapette (moment de
    l'accueil), la pile d'avis, puis ce qui est propre aux pages intérieures (gravure en direct, filtres, statuts,
    demande de devis). Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=1';
-import { initPages } from './pages.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=2';
+import { initPages } from './pages.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -277,6 +277,74 @@ function avisPile() {
   });
 }
 
+
+/* ———————————————————— v2 : une petite animation tirée du métier par section ———————————————————— */
+const ST = () => window.ScrollTrigger;
+const retour = () => etat.arrivee === 'retour';
+
+/* Spyder en trois repères : les faders montent au défilement jusqu'à leur niveau. */
+function faders() {
+  const ul = $('.reperes');
+  if (!ul || !ST()) return;
+  const poser = (p) => ul.style.setProperty('--pos', p.toFixed(3));
+  if (!retour()) poser(0);
+  ST().create({ trigger: ul, start: 'top 88%', end: 'top 45%', scrub: .5, invalidateOnRefresh: true, onUpdate: (st) => poser(st.progress), onRefresh: (st) => poser(st.progress) });
+}
+
+/* Cartes des animations : chaque geste se joue à l'arrivée de sa carte, puis à chaque survol. */
+function gestes() {
+  const liste = $$('.geste');
+  if (!liste.length) return;
+  const jouer = (g) => { g.classList.remove('joue'); void g.offsetWidth; g.classList.add('joue'); };
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { jouer(e.target); io.unobserve(e.target); } }), { threshold: .7 });
+  liste.forEach((g, i) => {
+    setTimeout(() => io.observe(g), i * 120);
+    const carte = g.closest('a');
+    if (carte && !tactile) carte.addEventListener('mouseenter', () => jouer(g));
+  });
+}
+
+/* Avis : les cartes tombent une à une sur la pile, puis les étoiles se remplissent. */
+function avisEntree() {
+  const pile = $('[data-avis-pile]');
+  if (!pile || !gsap || !ST() || retour()) return;
+  const cartes = $$('.avis-carte', pile), etoiles = $$('.avis-etoiles span');
+  gsap.set(cartes, { opacity: 0 });
+  gsap.set(etoiles, { scale: 0 });
+  ST().create({ trigger: pile, start: 'top 78%', once: true, onEnter() {
+    const ordre = [...cartes].reverse();
+    gsap.from(ordre, { y: -220, rotation: -14, duration: .7, stagger: .12, ease: 'back.out(1.3)', clearProps: 'transform' });
+    gsap.to(ordre, { opacity: 1, duration: .3, stagger: .12, clearProps: 'opacity' });
+    gsap.to(etoiles, { scale: 1, duration: .45, stagger: .1, ease: 'back.out(2.2)', delay: .5, clearProps: 'transform' });
+  } });
+}
+
+/* Le Feeling : l'enseigne s'allume comme un néon quand elle arrive à l'écran. */
+function neon() {
+  const el = $('.feeling-logo');
+  if (!el) return;
+  if (retour()) { el.classList.add('allume'); return; }
+  const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { el.classList.add('allume'); io.disconnect(); } }, { threshold: .6 });
+  io.observe(el);
+}
+
+/* Mariages : l'horloge avance avec les moments de la soirée et finit sur 4 h. */
+function horloge() {
+  const piste = $('.nuit-piste'), h = $('.horloge-heures'), m = $('.horloge-minutes');
+  if (!piste || !h || !m || !ST()) return;
+  const poser = (p) => { h.style.transform = `rotate(${(7 + 9 * p) * 30}deg)`; m.style.transform = `rotate(${9 * p * 360}deg)`; };
+  ST().create({ trigger: piste, start: 'top 70%', end: 'bottom 55%', scrub: .6, invalidateOnRefresh: true, onUpdate: (st) => poser(st.progress), onRefresh: (st) => poser(st.progress) });
+}
+
+/* Photobooth : la bande de tirage s'imprime au défilement. */
+function tirage() {
+  const t = $('.tirage');
+  if (!t || !ST()) return;
+  const poser = (p) => t.style.setProperty('--imprime', p.toFixed(3));
+  if (!retour()) poser(0);
+  ST().create({ trigger: t.parentElement, start: 'top 75%', end: 'top 15%', scrub: .5, invalidateOnRefresh: true, onUpdate: (st) => poser(st.progress), onRefresh: (st) => poser(st.progress) });
+}
+
 /* ———————————————————— Ouverture ———————————————————— */
 const OUV = '.ouv-ligne';
 const ANIM = '.ouv-anim';
@@ -286,6 +354,7 @@ demarrer({
     $$('canvas.etincelles').forEach((c) => { try { etincelles(c); } catch (err) { console.error(err); } });
     try { quiz(); } catch (err) { console.error('[quiz]', err); }
     try { avisPile(); } catch (err) { console.error('[avis]', err); }
+    [faders, gestes, avisEntree, neon, horloge, tirage].forEach((f) => { try { f(); } catch (err) { console.error('[' + f.name + ']', err); } });
     try { initPages(); } catch (err) { console.error('[pages]', err); }
   },
   /* Intro, moins de 3 s : une étincelle s'allume, file au-dessus du logo qui s'écrit, le trait cyan suit ;

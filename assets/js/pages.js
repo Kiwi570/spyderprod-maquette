@@ -1,7 +1,7 @@
 /* Pages intérieures de Spyder Prod : gravure en direct (module texte-grave-en-direct), filtres du catalogue,
    statuts des marchés de Noël (heure de Paris), demande de devis (module formulaire-par-etapes, préremplie
    par l'adresse : ?sujet=mariage, ?options=quiz). */
-import { rafraichir } from './socle/index.js?v=1';
+import { rafraichir } from './socle/index.js?v=2';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -57,7 +57,7 @@ function filtres() {
 async function gravure() {
   const root = $('[data-module="texte-grave-en-direct"]');
   if (!root) return;
-  const { init } = await import('./modules/texte-grave-en-direct.js?v=1');
+  const { init } = await import('./modules/texte-grave-en-direct.js?v=2');
   const champ = $('.tgd__entree', root);
   await init(root, { max: 16, texteVide: champ ? champ.placeholder : 'Votre prénom', telechargement: false, etincelles: true, style: 'grave', support: 'plaque' });
 }
@@ -71,7 +71,7 @@ async function devis() {
   if (sujet) { const r = $(`input[name="type"][value="${CSS.escape(sujet)}"]`, root); if (r) r.checked = true; }
   (q.get('options') || '').split(',').filter(Boolean).forEach((v) => { const c = $(`input[name="options"][value="${CSS.escape(v)}"]`, root); if (c) c.checked = true; });
   if (sujet === 'mariage' || sujet === 'anniversaire' || sujet === 'soiree') { const dj = $('input[name="options"][value="dj"]', root); if (dj) dj.checked = true; }
-  const { init } = await import('./modules/formulaire-par-etapes.js?v=1');
+  const { init } = await import('./modules/formulaire-par-etapes.js?v=2');
   await init(root, { mailto: '' });
   root.addEventListener('formulaire:envoye', () => {
     const fin = $('.fpe__fin', root);

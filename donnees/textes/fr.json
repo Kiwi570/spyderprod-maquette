@@ -99,7 +99,8 @@
       "titre": "Tout pour votre soirée",
       "texte": "Chaque animation se réserve seule ou avec le DJ. Les prix sont des prix de départ ; le devis est gratuit.",
       "voir": "Voir le détail",
-      "tout": "Toutes les animations"
+      "tout": "Toutes les animations",
+      "rec": "REC"
     },
     "quiz": {
       "titre": "Le quiz de Spyder",
@@ -212,7 +213,11 @@
       "inclus": "Inclus dans toutes les formules",
       "alt": "Le photobooth SpyBox, cadre en bois, dans une salle de mariage",
       "alt2": "Écran d'accueil du photobooth au nom des mariés",
-      "action": "Réserver la SpyBox"
+      "action": "Réserver la SpyBox",
+      "tCouleur": "Couleur",
+      "tSepia": "Sépia",
+      "tNb": "N&B",
+      "tirageAlt": "Stéphane et Sabine en couleur, sépia et noir et blanc"
     },
     "vinyles": {
       "titre": "Bar à vinyles",

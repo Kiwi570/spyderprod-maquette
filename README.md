@@ -5,6 +5,7 @@ Adresse de la maquette : https://spyderprod-maquette.vercel.app
 
 Direction « Nuit électrique » : nuit bleue, cyan du logo, étincelles froides ; titres Archivo étendu, texte Manrope.
 Moment de l'accueil : le quiz à la zapette (quatre questions chronométrées qui apprennent l'essentiel : fin vers 4 h, 20 zapettes, plus de 500 vinyles, 30 % d'acompte).
+V2 : une petite animation tirée du métier dans chaque section (faders, gestes des cartes, pile d'avis, néon du Feeling, planche gravée, horloge de la soirée, bande de tirage du photobooth).
 
 ## Pages
 

@@ -27,6 +27,9 @@ export default (c) => {
     <div class="pb-visuels">
       ${c.media({ nom: 'spybox', alt: c.s('animations.photobooth.alt'), cadrage: '45% 45%', classe: 'pb-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-anime="rideau"' })}
       ${c.media({ nom: 'spybox-ecran', alt: c.s('animations.photobooth.alt2'), cadrage: '50% 55%', classe: 'pb-vignette', sizes: '200px' })}
+      <div class="tirage" data-effet="tirage" data-superpose role="img" aria-label="${c.s('animations.photobooth.tirageAlt')}">
+        ${[['couleur', 'tCouleur'], ['sepia', 'tSepia'], ['nb', 'tNb']].map(([m, k]) => html`<figure class="tirage-pose tirage-pose--${m}">${c.media({ nom: 'stephane-sabine', alt: '', cadrage: '36% 30%', classe: 'tirage-photo', sizes: '120px' })}<figcaption>${c.t('animations.photobooth.' + k)}</figcaption></figure>`)}
+      </div>
     </div>
     <div class="pb-texte">
       <h2 data-anime="lignes">${c.t('animations.photobooth.titre')}</h2>

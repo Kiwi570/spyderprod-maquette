@@ -1,6 +1,8 @@
 /* Mariages : ouverture « grand titre puis bande panoramique », préparation, la soirée moment par moment,
    réserver sans mauvaise surprise, questions, bande courte de fin. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
+
+const GRADUATIONS = '<line x1="50" y1="8" x2="50" y2="15" transform="rotate(0 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(30 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(60 50 50)"/><line x1="50" y1="8" x2="50" y2="15" transform="rotate(90 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(120 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(150 50 50)"/><line x1="50" y1="8" x2="50" y2="15" transform="rotate(180 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(210 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(240 50 50)"/><line x1="50" y1="8" x2="50" y2="15" transform="rotate(270 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(300 50 50)"/><line x1="50" y1="8" x2="50" y2="12" transform="rotate(330 50 50)"/>';
 
 export const page = { cle: 'mariages', fichier: 'mariages', imagePartage: 'grok/mariages-ouverture-1280.webp' };
 
@@ -44,7 +46,16 @@ export default (c) => html`
       <div class="nuit-collant">
         <h2 data-anime="lignes">${c.t('mariages.nuit.titre')}</h2>
         <p data-anime>${c.t('mariages.nuit.texte')}</p>
-        ${c.media({ nom: 'grok/mariages-bal', alt: c.s('mariages.nuit.alt'), cadrage: '50% 55%', classe: 'nuit-media', sizes: '(max-width: 760px) 100vw, 42vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+        <div class="nuit-image">
+          ${c.media({ nom: 'grok/mariages-bal', alt: c.s('mariages.nuit.alt'), cadrage: '50% 55%', classe: 'nuit-media', sizes: '(max-width: 760px) 100vw, 42vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+          <svg class="horloge" viewBox="0 0 100 100" aria-hidden="true" data-visuel data-superpose>
+            <circle cx="50" cy="50" r="46" class="horloge-cadran"/>
+            <g class="horloge-graduations">${brut(GRADUATIONS)}</g>
+            <line x1="50" y1="50" x2="50" y2="26" class="horloge-heures" data-effet="horloge"/>
+            <line x1="50" y1="50" x2="50" y2="14" class="horloge-minutes"/>
+            <circle cx="50" cy="50" r="3.5" class="horloge-axe"/>
+          </svg>
+        </div>
       </div>
     </div>
     <div class="nuit-piste">

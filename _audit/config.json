@@ -1,1 +1,21 @@
-{"siteActuel":"www.spyderprod.fr","pagesTypes":["/","/mariages","/animations","/gravure","/contact"],"effets":["quiz","etincelles","gravure"]}
+{
+  "siteActuel": "www.spyderprod.fr",
+  "pagesTypes": [
+    "/",
+    "/mariages",
+    "/animations",
+    "/gravure",
+    "/contact"
+  ],
+  "effets": [
+    "quiz",
+    "etincelles",
+    "gravure",
+    "faders",
+    "cartes-gestes",
+    "pile-avis",
+    "neon",
+    "horloge",
+    "tirage"
+  ]
+}
