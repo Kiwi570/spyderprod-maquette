@@ -1,0 +1,21 @@
+… fichiers
+  fait en 0 s
+… mesures
+  16/234
+  44/234
+  73/234
+  93/234
+  119/234
+  145/234
+  167/234
+  193/234
+  212/234
+  fait en 295 s
+… mesures:balayage
+  fait en 48 s
+… ecran
+  fait en 14 s
+
+Échecs : 1 · À regarder : 9 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/animations --seulement=fichiers,mesures
+Rapport : /home/claude/spyderprod/spyderprod-maquette/_audit/rapport/rapport.md (passe 20261203-152905-complet-partiel)

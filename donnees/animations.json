@@ -1,0 +1,8 @@
+[
+  { "cle": "dj", "titre": "DJ, son et lumière", "prix": "Sur devis", "texte": "Contrôleur Denon Prime 4, enceintes de 1 000 W, lyres, laser et machine à fumée. Fin vers 4 h.", "image": "salle-violette", "ancre": "effets", "page": "animations", "alt": "Salle de réception éclairée en violet par Spyder" },
+  { "cle": "photobooth", "titre": "Photobooth SpyBox", "prix": "Dès 149 €", "texte": "Photos illimitées, tirages instantanés en option, du vin d'honneur à la fin de soirée.", "image": "spybox", "ancre": "photobooth", "page": "animations", "alt": "Le photobooth SpyBox dans une salle de mariage" },
+  { "cle": "vinyles", "titre": "Bar à vinyles", "prix": "Dès 250 €", "texte": "Plus de 500 disques : chacun choisit le sien dans les bacs.", "image": "grok/animations-vinyles", "ancre": "vinyles", "page": "animations", "alt": "Bacs de vinyles et platine sous les lumières" },
+  { "cle": "video", "titre": "Film de mariage", "prix": "Dès 300 €", "texte": "Un film élégant de votre journée, et un livre d'or vidéo.", "image": "grok/animations-video", "ancre": "video", "page": "animations", "alt": "Caméra sur stabilisateur face à la piste" },
+  { "cle": "jeux", "titre": "Quiz et jeux", "prix": "Sur devis", "texte": "Quiz à 20 zapettes, Les 12 mois, Elle et lui, karaoké.", "image": "quiz-invites", "ancre": "jeux", "page": "animations", "alt": "Invités qui jouent au quiz, zapette en main" },
+  { "cle": "location", "titre": "Location de matériel", "prix": "Dès 50 €", "texte": "Son, lumière, effets : livraison et installation selon disponibilité.", "image": "grok/animations-location", "ancre": "location", "page": "animations", "alt": "Enceintes et pont lumière installés dans une salle vide" }
+]

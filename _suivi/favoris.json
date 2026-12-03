@@ -1,0 +1,251 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures. Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin.",
+ "activite": [
+  "spectacle"
+ ],
+ "metier": "animateur DJ mariage soirée sonorisation",
+ "besoin": [],
+ "ton": [
+  "énergique"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "spyderprod-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "les-plus-hautes-eaux-maquette",
+   "client": "compagnie de théâtre gestuel et clown pour tous publics, tournée dans le Grand Ouest",
+   "metier": "compagnie de théâtre",
+   "pourquoi": "Compagnie de théâtre : nuit bleue, photos bichromes qui reprennent couleur sous une nappe d'eau WebGL, échelle de crue.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/haut",
+     "note_section": 5,
+     "titre": "Héros sous la montée des eaux",
+     "capture": "medias/les-plus-hautes-eaux-maquette/haut-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "nolanis-maquette",
+   "client": "Agence de communication visuelle à Strasbourg : print et web, espaces publicitaires, publipostage, photo et vidéo, objets publicitaires, sauvegarde en ligne, formation photo",
+   "metier": "agence de communication visuelle",
+   "pourquoi": "Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.",
+   "proche": [
+    "activité proche",
+    "ambiance énergique"
+   ],
+   "lumiere": "clair",
+   "note_maquette": 86,
+   "en_ligne": "https://nolanis-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "nolanis-maquette/debut",
+     "note_section": 5,
+     "titre": "Votre agence de communication visuelle à Strasbourg",
+     "capture": "medias/nolanis-maquette/debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "apasdechien-maquette",
+   "client": "éducatrice canine et promeneuse",
+   "metier": "éducatrice canine, promeneuse de chiens",
+   "pourquoi": "Éducatrice canine : crème, vert sapin et jaune, laisse dorée qui serpente d'une section à l'autre, balle à lancer.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 87,
+   "en_ligne": "https://apasdechien-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "apasdechien-maquette/hero",
+     "note_section": 4,
+     "titre": "Sous-bois en lumière tachetée et balle à lancer",
+     "capture": "medias/apasdechien-maquette/hero-p1440.jpg",
+     "video": "medias/apasdechien-maquette/hero-p720.mp4",
+     "fiche": "sections/apasdechien-maquette/hero.json",
+     "en_ligne": "https://apasdechien-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "galerie",
+     "id": "apasdechien-maquette/en-images",
+     "note_section": 4,
+     "titre": "Bande de photos révélées au flair",
+     "capture": "medias/apasdechien-maquette/en-images-p1440.jpg",
+     "video": "medias/apasdechien-maquette/en-images-p720.mp4",
+     "fiche": "sections/apasdechien-maquette/en-images.json",
+     "en_ligne": "https://apasdechien-maquette.vercel.app"
+    },
+    {
+     "page": "contact",
+     "role": "ouverture",
+     "id": "apasdechien-maquette/contact-hero",
+     "note_section": 3,
+     "titre": "Héros court de contact",
+     "capture": "medias/apasdechien-maquette/contact-hero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/apasdechien-maquette/contact-hero.json",
+     "en_ligne": "https://apasdechien-maquette.vercel.app/contact"
+    },
+    {
+     "page": "balade",
+     "role": "étapes",
+     "id": "apasdechien-maquette/balade-deroule",
+     "note_section": 4,
+     "titre": "Horloge de la balade",
+     "capture": "medias/apasdechien-maquette/balade-deroule-p1440.jpg",
+     "video": "medias/apasdechien-maquette/balade-deroule-p720.mp4",
+     "fiche": "sections/apasdechien-maquette/balade-deroule.json",
+     "en_ligne": "https://apasdechien-maquette.vercel.app/balade"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "pierre-becq-lanterne-maquette",
+   "client": "antiquaire à Metz (mobilier et objets d'art du XVIe au XXe siècle, expertise, achat de successions)",
+   "metier": "antiquaire",
+   "pourquoi": "Antiquaire : bois sombre et or, Bodoni italique, objets mis en scène.",
+   "proche": [],
+   "lumiere": "sombre",
+   "note_maquette": 89,
+   "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/haut",
+     "note_section": 5,
+     "titre": "Flamme sur la boiserie",
+     "capture": "medias/pierre-becq-lanterne-maquette/haut-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/haut-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/haut.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/coups-de-coeur",
+     "note_section": 5,
+     "titre": "Salle des coups de cœur",
+     "capture": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/coups-de-coeur.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "page": "expertise",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/expertise-entree",
+     "note_section": 4,
+     "titre": "Loupe d'expert sur le bureau",
+     "capture": "medias/pierre-becq-lanterne-maquette/expertise-entree-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/expertise-entree-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/expertise-entree.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/expertise"
+    },
+    {
+     "page": "galerie",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/galerie-galerie-bloc",
+     "note_section": 4,
+     "titre": "Vitrine filtrable",
+     "capture": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/galerie-galerie-bloc.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/galerie"
+    }
+   ]
+  }
+ ]
+}

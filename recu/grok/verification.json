@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-03T14:36:20.539Z",
+  "plan": "/home/claude/spyderprod/spyderprod-maquette/plan-images.json",
+  "attendus": 17,
+  "recus": 17,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A wedding reception dance floor at night seen from the back of the room: cyan and deep blue moving-head light beams fanning through haze above the floor, guests shown only as small dark backlit silhouettes dancing, two cold spark fountains glowing warm gold on the floor near the right edge. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "quiz-salle.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A dark wedding reception room seen from behind round tables with white linen, guests shown only from behind as soft blurred silhouettes seated at the tables, all turned toward a bright blank projection screen at the far wall, a soft projector beam crossing the haze from the back. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-appel.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "The end of a wedding party on an empty polished wooden dance floor: scattered confetti, one cold spark fountain still glowing gold, low heavy fog on the floor, cyan light beams in the haze above, upper half of the frame dark and calm. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-appel-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "The end of a wedding party on an empty polished wooden dance floor: scattered confetti, one cold spark fountain still glowing gold, low heavy fog on the floor, cyan light beams in the haze above, upper half of the frame dark and calm. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "mariages-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A rural wedding reception hall at blue hour just before the guests arrive: long tables with white linen and candles, warm string lights under exposed oak beams, an empty dance floor at the far end lit by cyan beams in light haze, tall windows showing deep blue dusk, nobody in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "mariages-bal.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A newly married couple seen from behind, slow dancing alone in the middle of the dance floor, ankle-deep heavy white low fog covering the wooden floor, a single warm spotlight from above and cyan beams in the background haze, guests as distant soft silhouettes. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "sabprod-atelier.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Close-up of a light wooden board on a workbench being engraved by a thin bright laser point, a delicate wisp of smoke, small offcuts of birch plywood and a few blank wooden coasters around, warm workshop light and a soft cyan reflection. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/accueil-ouverture",
+      "attendu": "accueil-ouverture.jpg",
+      "fichier": "accueil-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/accueil-ouverture",
+      "mobile": true,
+      "attendu": "accueil-ouverture-mobile.jpg",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A wedding reception dance floor at night seen from the back of the room: cyan and deep blue moving-head light beams fanning through haze above the floor, guests shown only as small dark backlit silhouettes dancing, two cold spark fountains glowing warm gold on the floor near the right edge. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/quiz-salle",
+      "attendu": "quiz-salle.jpg",
+      "fichier": "quiz-salle.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A dark wedding reception room seen from behind round tables with white linen, guests shown only from behind as soft blurred silhouettes seated at the tables, all turned toward a bright blank projection screen at the far wall, a soft projector beam crossing the haze from the back. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "attendu": "accueil-appel.jpg",
+      "fichier": "accueil-appel.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The end of a wedding party on an empty polished wooden dance floor: scattered confetti, one cold spark fountain still glowing gold, low heavy fog on the floor, cyan light beams in the haze above, upper half of the frame dark and calm. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "mobile": true,
+      "attendu": "accueil-appel-mobile.jpg",
+      "fichier": "accueil-appel-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The end of a wedding party on an empty polished wooden dance floor: scattered confetti, one cold spark fountain still glowing gold, low heavy fog on the floor, cyan light beams in the haze above, upper half of the frame dark and calm. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/mariages-ouverture",
+      "attendu": "mariages-ouverture.jpg",
+      "fichier": "mariages-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/mariages-ouverture",
+      "mobile": true,
+      "attendu": "mariages-ouverture-mobile.jpg",
+      "fichier": "mariages-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A rural wedding reception hall at blue hour just before the guests arrive: long tables with white linen and candles, warm string lights under exposed oak beams, an empty dance floor at the far end lit by cyan beams in light haze, tall windows showing deep blue dusk, nobody in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/mariages-bal",
+      "attendu": "mariages-bal.jpg",
+      "fichier": "mariages-bal.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A newly married couple seen from behind, slow dancing alone in the middle of the dance floor, ankle-deep heavy white low fog covering the wooden floor, a single warm spotlight from above and cyan beams in the background haze, guests as distant soft silhouettes. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/animations-ouverture",
+      "attendu": "animations-ouverture.jpg",
+      "fichier": "animations-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/animations-ouverture",
+      "mobile": true,
+      "attendu": "animations-ouverture-mobile.jpg",
+      "fichier": "animations-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/animations-vinyles",
+      "attendu": "animations-vinyles.jpg",
+      "fichier": "animations-vinyles.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/animations-video",
+      "attendu": "animations-video.jpg",
+      "fichier": "animations-video.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/animations-location",
+      "attendu": "animations-location.jpg",
+      "fichier": "animations-location.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/sabprod-atelier",
+      "attendu": "sabprod-atelier.jpg",
+      "fichier": "sabprod-atelier.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Close-up of a light wooden board on a workbench being engraved by a thin bright laser point, a delicate wisp of smoke, small offcuts of birch plywood and a few blank wooden coasters around, warm workshop light and a soft cyan reflection. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic night-event photography, electric, joyful and warm mood, palette of deep night blue, electric cyan and small touches of warm golden sparkle, moving-head light beams through light haze, cyan and deep blue, with warm golden highlights, tactile polished wooden dance floor, white table linen, exposed oak beams and soft fabric drapes, set in a rural reception hall in the French countryside, a village-scale function room with oak beams on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "attendu": "contact-ouverture.jpg",
+      "fichier": "contact-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "mobile": true,
+      "attendu": "contact-ouverture-mobile.jpg",
+      "fichier": "contact-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.jpg",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    }
+  ]
+}

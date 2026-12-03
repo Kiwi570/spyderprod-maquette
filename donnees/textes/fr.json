@@ -1,0 +1,409 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "Demander un devis",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Suivre Spyder",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires et quiz simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Animateur DJ · Tours",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "siret": "Stéphane Borde · SIRET 510 361 645 00029",
+    "zone": "Tours et sa région",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "etsy": "Boutique SabProd sur Etsy",
+    "nouvelOnglet": "(nouvel onglet)",
+    "spyder": "Spyder, DJ et animations",
+    "sabine": "Sabine, gravure et flocage",
+    "devis": "Devis gratuit"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Spyder Prod : animateur DJ à Tours, mariages et soirées",
+      "description": "Animateur DJ à Tours depuis plus de 25 ans : mariages, anniversaires, soirées. Photobooth, bar à vinyles, vidéo, quiz à 20 zapettes, location de matériel.",
+      "nav": "Accueil",
+      "partageAlt": "Spyder Prod, animateur DJ à Tours : la piste dans les faisceaux bleus",
+      "accroche": "Votre soirée, jusqu'au bout de la nuit"
+    },
+    "mariages": {
+      "titre": "Mariages : Spyder Prod, DJ à Tours",
+      "description": "Une soirée de mariage préparée ensemble, du vin d'honneur au dernier slow : déroulé, jeux, réservation et questions fréquentes.",
+      "nav": "Mariages",
+      "partageAlt": "Salle de mariage à l'heure bleue, piste prête",
+      "accroche": "Du vin d'honneur au dernier slow"
+    },
+    "animations": {
+      "titre": "Animations : photobooth, bar à vinyles, vidéo, jeux, location",
+      "description": "Photobooth SpyBox dès 149 €, bar à vinyles dès 250 €, film de mariage dès 300 €, quiz à 20 zapettes, effets et location de matériel dès 50 €.",
+      "nav": "Animations",
+      "partageAlt": "Faisceaux de lyres et étincelles froides sur une piste vide",
+      "accroche": "Tout ce qui fait une soirée"
+    },
+    "gravure": {
+      "titre": "Gravure et flocage SabProd : planches, verres, textile, APE",
+      "description": "SabProd grave, découpe et floque : planches apéro dès 6 €, coques 16 €, textile DTF, verres, mugs, mariage, et une offre spéciale pour les APE.",
+      "nav": "Gravure",
+      "partageAlt": "Planche de bois gravée au laser dans l'atelier",
+      "accroche": "Gravé à votre prénom"
+    },
+    "contact": {
+      "titre": "Contact et devis : Spyder Prod",
+      "description": "Demandez un devis gratuit pour votre mariage ou votre soirée, ou écrivez à Sabine pour la gravure et le flocage.",
+      "nav": "Contact",
+      "partageAlt": "Carnet ouvert et casque sur une table au crépuscule",
+      "accroche": "Parlons de votre soirée"
+    },
+    "404": {
+      "titre": "Page introuvable : Spyder Prod",
+      "description": "Cette page a quitté la soirée.",
+      "nav": "Page introuvable",
+      "partageAlt": "Piste vide après la fête",
+      "accroche": "La piste est vide"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "sur": "Animateur DJ · Tours et sa région",
+      "titre1": "Votre soirée,",
+      "titre2": "jusqu'au bout",
+      "titre3": "de la nuit",
+      "texte": "Mariages, anniversaires, soirées : Spyder anime vos événements depuis plus de 25 ans, avec le son, la lumière et les jeux.",
+      "action": "Demander un devis",
+      "action2": "Jouer au quiz",
+      "info": "Au Feeling, jeudi et vendredi dès 22 h",
+      "alt": "Piste de danse d'un mariage la nuit, faisceaux bleus et fontaines d'étincelles"
+    },
+    "spyder": {
+      "titre": "Spyder, c'est Stéphane",
+      "texte": "Depuis plus de 25 ans, Stéphane Borde, alias Spyder, anime mariages, anniversaires et soirées en Touraine. Il prépare la soirée avec vous, lit la piste et garde du matériel de secours pour chaque appareil. À ses côtés, Sabine grave et floque sous le nom de SabProd.",
+      "r1v": "25 ans",
+      "r1t": "de soirées animées en Touraine",
+      "r2v": "4,9 sur 5",
+      "r2t": "moyenne de 43 avis, de 2019 à 2022",
+      "r3v": "Jeudi, vendredi",
+      "r3t": "aux platines du Feeling, dès 22 h",
+      "lien": "Préparer un mariage",
+      "legende": "Stéphane et Sabine"
+    },
+    "animations": {
+      "titre": "Tout pour votre soirée",
+      "texte": "Chaque animation se réserve seule ou avec le DJ. Les prix sont des prix de départ ; le devis est gratuit.",
+      "voir": "Voir le détail",
+      "tout": "Toutes les animations"
+    },
+    "quiz": {
+      "titre": "Le quiz de Spyder",
+      "texte": "Vos invités y jouent avec 20 zapettes. À vous : quatre questions, quinze secondes chacune.",
+      "question": "Question",
+      "sur": "sur",
+      "points": "points",
+      "secondes": "s",
+      "suivante": "Question suivante",
+      "score": "Voir mon score",
+      "rejouer": "Rejouer",
+      "ajouter": "Ajouter le quiz à mon devis",
+      "sonOui": "Son : oui",
+      "sonNon": "Son : non",
+      "bonne": "Bonne réponse !",
+      "rate": "Raté !",
+      "temps": "Temps écoulé !",
+      "laBonne": "La bonne réponse :",
+      "zapette": "Zapette",
+      "score4": "Sans faute. Vous pourriez animer la soirée… mais laissez plutôt Spyder le faire.",
+      "score23": "Belle partie. Le soir venu, vos invités jouent par équipes, avec de vrais buzzers.",
+      "score01": "Vos invités feront mieux, avec 20 zapettes et Spyder au micro.",
+      "votreScore": "Votre score",
+      "repli": "Le quiz se joue avec JavaScript. En bref : soirée jusque vers 4 h, 20 zapettes pour le quiz, plus de 500 vinyles au bar, 30 % d'acompte pour réserver.",
+      "salle": "Salle de réception dans la pénombre, invités de dos face à l'écran"
+    },
+    "avis": {
+      "titre": "43 avis, 4,9 sur 5",
+      "texte": "Mariages, anniversaires et soirées, de 2019 à 2022, sur mariages.net, Google, Facebook et par courrier.",
+      "suivant": "Avis suivant",
+      "precedent": "Avis précédent"
+    },
+    "feeling": {
+      "titre": "Spyder au Feeling",
+      "texte": "Chaque jeudi et chaque vendredi dès 22 h, Spyder est aux platines du Feeling, karaoké et discothèque, 20 rue Jules Favre à Tours. Le meilleur moyen de l'entendre avant votre soirée.",
+      "lien": "Le site du Feeling"
+    },
+    "sabprod": {
+      "sur": "SabProd",
+      "titre": "Gravé par Sabine",
+      "texte": "Planches apéro dès 6 €, coques 16 €, textile, verres, mugs, souvenirs de mariage : Sabine grave et floque, et propose une offre pour les associations de parents d'élèves.",
+      "action": "Voir les créations"
+    },
+    "appel": {
+      "titre": "Votre date est‑elle libre ?",
+      "texte": "Dites-nous la date, le lieu et le nombre d'invités : Spyder vous répond avec un devis gratuit.",
+      "action": "Demander un devis",
+      "alt": "Fin de soirée : confettis, fontaine d'étincelles froides et brume"
+    }
+  },
+  "mariages": {
+    "ouv": {
+      "sur": "Mariages",
+      "titre1": "Du vin d'honneur",
+      "titre2": "au dernier slow",
+      "texte": "Une soirée préparée ensemble, menée au micro et aux platines par Spyder.",
+      "action": "Vérifier ma date",
+      "info": "Pour un mariage, on réserve souvent 1 à 2 ans avant",
+      "alt": "Salle de mariage à l'heure bleue, tables dressées et piste prête"
+    },
+    "prep": {
+      "titre": "On prépare tout ensemble",
+      "texte": "Un rendez-vous de préparation pour caler le déroulé, les jeux et la musique. Spyder vous demande une courte playlist, et trois titres qui comptent.",
+      "t1": "L'entrée des mariés",
+      "t2": "Le gâteau",
+      "t3": "La première danse",
+      "fin": "Les demandes de vos invités passent au bon moment ; le reste, Spyder le lit sur la piste.",
+      "alt": "Spyder aux platines, la piste en face"
+    },
+    "nuit": {
+      "titre": "La soirée, moment par moment",
+      "texte": "Le fil d'une soirée de mariage avec Spyder. Tout se règle avec vous au rendez-vous de préparation.",
+      "alt": "Les mariés dansent leur premier slow dans la fumée lourde"
+    },
+    "reserver": {
+      "titre": "Réserver sans mauvaise surprise",
+      "a1": "30 % d'acompte",
+      "a1t": "À la signature, sur le forfait (les options peuvent s'ajouter plus tard). Le solde se règle le jour J.",
+      "a2": "Un remplaçant prévu",
+      "a2t": "Si Spyder a un imprévu, un prestataire le remplace sans surcoût.",
+      "a3": "Du matériel de secours",
+      "a3t": "Une enceinte couvre à elle seule environ 150 personnes ; clé USB et PC de secours pour la musique et la lumière.",
+      "a4": "Déclaré et assuré",
+      "a4t": "Entrepreneur déclaré, assuré, avec du matériel professionnel."
+    },
+    "faq": {
+      "titre": "Vos questions"
+    },
+    "fin": {
+      "titre": "Votre date est‑elle libre ?",
+      "texte": "Donnez la date et le lieu : Spyder vous répond.",
+      "action": "Demander ma date"
+    }
+  },
+  "animations": {
+    "ouv": {
+      "sur": "Animations",
+      "titre1": "Tout ce qui fait",
+      "titre2": "une soirée",
+      "texte": "Chaque animation se réserve seule ou avec le DJ. Prix de départ, devis gratuit.",
+      "action": "Composer ma soirée",
+      "info": "Devis gratuit",
+      "alt": "Faisceaux de lyres et étincelles froides sur une piste vide"
+    },
+    "photobooth": {
+      "titre": "Photobooth SpyBox",
+      "texte": "Un cadre en bois, un écran tactile et deux lampes : vos invités se photographient du vin d'honneur jusqu'en fin de soirée. L'écran d'accueil porte vos prénoms.",
+      "formules": "Formules",
+      "options": "Options",
+      "inclus": "Inclus dans toutes les formules",
+      "alt": "Le photobooth SpyBox, cadre en bois, dans une salle de mariage",
+      "alt2": "Écran d'accueil du photobooth au nom des mariés",
+      "action": "Réserver la SpyBox"
+    },
+    "vinyles": {
+      "titre": "Bar à vinyles",
+      "prix": "Dès 250 €",
+      "texte": "Plus de 500 disques 33 et 45 tours : rock, disco, variété française, pop, funk. Chacun fouille dans les bacs comme autrefois, choisit son vinyle, et Spyder le fait tourner.",
+      "alt": "Bacs en bois remplis de vinyles et platine sous les lumières"
+    },
+    "video": {
+      "titre": "Film de mariage",
+      "prix": "Dès 300 €",
+      "texte": "Un film élégant et cinématographique qui raconte votre journée et fait revivre son ambiance.",
+      "livre": "Le livre d'or vidéo : vos invités laissent un message de quelques secondes. 99 €, et 49 € pour le montage de toutes les vidéos.",
+      "lien": "Voir un extrait sur YouTube",
+      "alt": "Caméra sur stabilisateur face à la piste",
+      "alt2": "Les mariés au micro pendant la soirée"
+    },
+    "jeux": {
+      "titre": "Le quiz et les jeux",
+      "texte": "Deux ou trois jeux modernes pendant le repas, si vous le voulez : on les choisit ensemble.",
+      "j1": "Le quiz interactif",
+      "j1t": "Culture générale ou blind test, avec 20 zapettes professionnelles sans fil : en équipe, en duo ou en solo, réponses A, B, C, D ou au buzzer, sur grand écran. Vidéoprojecteur fourni.",
+      "j2": "Les 12 mois",
+      "j2t": "Des chaises musicales revisitées : à chaque tour, une chaise de moins et un objet à trouver dans la salle. Gages pour les éliminés, duel final.",
+      "j3": "Elle et lui",
+      "j3t": "Les mariés dos à dos, une pancarte dans chaque main : se connaissent-ils vraiment ?",
+      "j4": "Le karaoké",
+      "j4t": "Un large catalogue, à choisir souvent table par table. Vidéoprojecteur et écran nécessaires.",
+      "alt": "Invités d'un mariage qui jouent au quiz",
+      "alt2": "Invitées qui réagissent à une question du quiz",
+      "essayer": "Essayer le quiz"
+    },
+    "effets": {
+      "titre": "Son, lumière, étincelles",
+      "texte": "Le matériel de Spyder, réglé pour la salle et la soirée.",
+      "son": "Le son",
+      "son1": "Contrôleur Denon DJ Prime 4",
+      "son2": "2 enceintes amplifiées de 1 000 W RMS",
+      "son3": "Caisson de basses de 1 500 W",
+      "son4": "2 colonnes de 500 W RMS",
+      "son5": "2 micros, à main et serre-tête",
+      "lumiere": "La lumière et les effets",
+      "lum1": "Machine à étincelles froides",
+      "lum2": "Machine à fumée lourde de 2 000 W",
+      "lum3": "2 geysers, lyres beam et gobo",
+      "lum4": "Laser RGB, lumière UV, bulles",
+      "lum5": "Pilotage DMX par ordinateur",
+      "alt": "Deux machines à étincelles froides en marche",
+      "alt2": "Fontaines d'étincelles froides de part et d'autre des mariés"
+    },
+    "location": {
+      "titre": "Location de matériel",
+      "prix": "Dès 50 €",
+      "texte": "Pour une fête sans DJ : enceinte et caisson, lumières, pont, console Bluetooth, contrôleur DJ, PC, deux micros, machine à fumée, geyser. En option : étincelles froides, fumée lourde, vidéoprojecteur et écran.",
+      "info": "Livraison, installation et désinstallation selon disponibilité.",
+      "action": "Demander la location",
+      "alt": "Enceintes, caisson et pont lumière installés dans une salle vide"
+    },
+    "fin": {
+      "titre": "Composez votre soirée",
+      "texte": "Cochez les animations qui vous tentent : Spyder vous répond avec un devis.",
+      "action": "Composer ma soirée"
+    }
+  },
+  "gravure": {
+    "ouv": {
+      "sur": "SabProd · gravure et flocage",
+      "titre1": "Gravé à",
+      "titre2": "votre prénom",
+      "texte": "Sabine grave, découpe et floque : bois, verre, textile, mugs. Tapez un prénom, il se grave sur une planche apéro.",
+      "action": "Demander un devis à Sabine",
+      "info": "Planche apéro dès 6 €",
+      "label": "Votre prénom",
+      "vide": "Votre prénom",
+      "legende": "Aperçu indicatif : le rendu réel dépend du bois.",
+      "regraver": "Regraver",
+      "repli": "Votre prénom, gravé au laser sur une planche en bois.",
+      "finition": "Finition",
+      "grave": "Gravé au laser",
+      "support": "Support",
+      "planche": "Planche apéro"
+    },
+    "catalogue": {
+      "titre": "Les créations",
+      "texte": "Chaque pièce se personnalise : prénom, date, dessin, photo. Devis sur demande.",
+      "filtres": "Filtrer les créations",
+      "tout": "Tout",
+      "maison": "Maison",
+      "mariage": "Mariage",
+      "textile": "Textile",
+      "cadeaux": "Cadeaux",
+      "vide": "Aucune création dans cette catégorie."
+    },
+    "ape": {
+      "sur": "Associations de parents d'élèves",
+      "titre": "Offre spéciale APE",
+      "texte": "Kermesse, marché de Noël, fête de l'école, cadeaux pour les enseignants, tombola : des objets à personnaliser, fabriqués localement, à revendre au profit de l'école.",
+      "produit": "Article",
+      "prixApe": "Prix APE",
+      "prixConseille": "Prix de vente conseillé",
+      "dessin": "Avec le dessin d'un enfant : 3 € de plus par pièce.",
+      "minimum": "Minimum 20 articles, plusieurs modèles par article. D'autres projets à l'étude sur demande.",
+      "action": "Demander l'offre APE",
+      "dessinOui": "dessin possible"
+    },
+    "marches": {
+      "titre": "Sur les marchés de Noël",
+      "texte": "Sabine et ses créations en Touraine, décembre 2026.",
+      "avenir": "À venir",
+      "aujourdhui": "Aujourd'hui",
+      "passe": "Passé",
+      "alt": "Sabine sur son stand de marché, entourée de créations en bois",
+      "atelier": "Atelier de gravure : planche gravée au laser"
+    },
+    "contact": {
+      "titre": "Écrire à Sabine",
+      "texte": "Une idée, un cadeau, une série pour une association : Sabine vous répond.",
+      "etsy": "La boutique en ligne SabProd37"
+    }
+  },
+  "contact": {
+    "ouv": {
+      "sur": "Contact",
+      "titre1": "Parlons de",
+      "titre2": "votre soirée",
+      "texte": "Une date, un lieu, un nombre d'invités : Spyder vous répond avec un devis gratuit.",
+      "action": "Commencer la demande",
+      "info": "Tours et sa région",
+      "alt": "Carnet ouvert, casque et stylo sur une table au crépuscule"
+    },
+    "devis": {
+      "titre": "Votre demande de devis",
+      "texte": "Quatre étapes, deux minutes. Rien n'est envoyé : c'est une maquette.",
+      "etape": "Étape",
+      "e1": "L'événement",
+      "e2": "Date et lieu",
+      "e3": "Les animations",
+      "e4": "Vos coordonnées",
+      "type": "Quel événement ?",
+      "tMariage": "Mariage",
+      "tAnniversaire": "Anniversaire",
+      "tSoiree": "Soirée privée",
+      "tEntreprise": "Entreprise ou CE",
+      "tAsso": "Association ou APE",
+      "tGravure": "Gravure et flocage",
+      "date": "Date",
+      "dateAide": "Si vous ne l'avez pas encore, laissez vide.",
+      "commune": "Commune ou salle",
+      "invites": "Nombre d'invités (environ)",
+      "options": "Ce qui vous tente",
+      "oDj": "DJ, son et lumière",
+      "oPhotobooth": "Photobooth SpyBox",
+      "oVinyles": "Bar à vinyles",
+      "oVideo": "Film de mariage",
+      "oLivre": "Livre d'or vidéo",
+      "oQuiz": "Quiz à 20 zapettes",
+      "oEtincelles": "Étincelles froides",
+      "oFumee": "Fumée lourde",
+      "oLocation": "Location de matériel",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Un mot sur votre soirée",
+      "donnees": "Vos réponses servent seulement à préparer le devis. <a href=\"#pied\">Politique de confidentialité</a> : à compléter.",
+      "precedent": "Retour",
+      "suivant": "Continuer",
+      "envoyer": "Envoyer la demande",
+      "recap": "Votre demande",
+      "recapVide": "Rien de choisi pour l'instant.",
+      "envoye": "Demande simulée : rien n'a été envoyé. Sur le vrai site, Spyder vous répondrait avec un devis.",
+      "erreurType": "Choisissez un type d'événement.",
+      "erreurNom": "Indiquez votre nom.",
+      "erreurEmail": "Indiquez une adresse e-mail valide, par exemple prenom@exemple.fr.",
+      "erreurTel": "Ce numéro semble incomplet : dix chiffres, par exemple 06 12 34 56 78.",
+      "merci": "Merci, votre demande est prête.",
+      "nouvelle": "Nouvelle demande",
+      "c1": "Événement",
+      "c2": "Date",
+      "c3": "Animations",
+      "c4": "Coordonnées",
+      "c5": "Récapitulatif"
+    },
+    "personnes": {
+      "titre": "En direct",
+      "feeling": "Spyder au Feeling",
+      "feelingT": "Jeudi et vendredi dès 22 h, 20 rue Jules Favre, Tours."
+    }
+  },
+  "introuvable": {
+    "titre": "La piste est vide",
+    "texte": "Cette page a quitté la soirée. Revenez à l'accueil, la musique y joue encore.",
+    "retour": "Retour à l'accueil",
+    "alt": "Piste vide après la fête, un pied de micro seul dans la lumière"
+  }
+}

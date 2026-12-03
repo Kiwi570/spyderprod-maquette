@@ -1,0 +1,3273 @@
+{
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Piste de danse d'un mariage la nuit, faisceaux de lumière bleus et cyan dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "8cf54a424fbdcfd6",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "56% 60%"
+    },
+    "cadrage": "75% 53%",
+    "sujet": {
+      "x": 46.9,
+      "y": 18.2,
+      "l": 50,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 21928,
+      "grok/accueil-ouverture-1280.webp": 57148,
+      "grok/accueil-ouverture-1920.webp": 93482,
+      "grok/accueil-ouverture-mobile-640.webp": 43170,
+      "grok/accueil-ouverture-mobile-1080.webp": 83576
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Piste de danse d'un mariage la nuit, faisceaux de lumière bleus et cyan dans la brume\", cadrage: '75% 53%', cadrageMobile: '56% 60%', sizes: '100vw', priorite: true })"
+  },
+  "grok/quiz-salle": {
+    "nom": "grok/quiz-salle",
+    "source": "recu/grok/quiz-salle.jpg",
+    "role": "section-fond",
+    "alt": "Salle de réception dans la pénombre, invités de dos autour des tables",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "60e6d21b7f02def6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "58% 48%",
+    "sujet": {
+      "x": 37.5,
+      "y": 11.1,
+      "l": 56.3,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/quiz-salle-640.webp",
+      "grok/quiz-salle-1280.webp",
+      "grok/quiz-salle-1920.webp",
+      "grok/quiz-salle-2560.webp",
+      "grok/quiz-salle-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/quiz-salle-640.webp": 21050,
+      "grok/quiz-salle-1280.webp": 51322,
+      "grok/quiz-salle-1920.webp": 81068,
+      "grok/quiz-salle-2560.webp": 116586,
+      "grok/quiz-salle-mobile-640.webp": 32444
+    },
+    "media": "c.media({ nom: 'grok/quiz-salle', alt: \"Salle de réception dans la pénombre, invités de dos autour des tables\", cadrage: '58% 48%', cadrageMobile: '50% 48%', sizes: '100vw' })"
+  },
+  "grok/accueil-appel": {
+    "nom": "grok/accueil-appel",
+    "source": "recu/grok/accueil-appel.jpg",
+    "role": "section-fond",
+    "alt": "Fin de soirée : confettis sur le parquet, fontaine d'étincelles froides et brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2bf90e4c47035235",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "52% 63%"
+    },
+    "cadrage": "56% 70%",
+    "sujet": {
+      "x": 31.3,
+      "y": 38.9,
+      "l": 43.8,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.93,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-appel-640.webp",
+      "grok/accueil-appel-1280.webp",
+      "grok/accueil-appel-1920.webp",
+      "grok/accueil-appel-2560.webp",
+      "grok/accueil-appel-mobile-640.webp",
+      "grok/accueil-appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-appel-640.webp": 18442,
+      "grok/accueil-appel-1280.webp": 54486,
+      "grok/accueil-appel-1920.webp": 91406,
+      "grok/accueil-appel-2560.webp": 128416,
+      "grok/accueil-appel-mobile-640.webp": 70448,
+      "grok/accueil-appel-mobile-1080.webp": 133840
+    },
+    "media": "c.media({ nom: 'grok/accueil-appel', alt: \"Fin de soirée : confettis sur le parquet, fontaine d'étincelles froides et brume\", cadrage: '56% 70%', cadrageMobile: '52% 63%', sizes: '100vw' })"
+  },
+  "grok/mariages-ouverture": {
+    "nom": "grok/mariages-ouverture",
+    "source": "recu/grok/mariages-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Salle de mariage à l'heure bleue, longues tables dressées, guirlandes lumineuses et piste prête",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "cbbb51a227839bef",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "63% 57%"
+    },
+    "cadrage": "64% 57%",
+    "sujet": {
+      "x": 3.1,
+      "y": 18.2,
+      "l": 93.8,
+      "h": 68.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/mariages-ouverture-640.webp",
+      "grok/mariages-ouverture-1280.webp",
+      "grok/mariages-ouverture-1920.webp",
+      "grok/mariages-ouverture-mobile-640.webp",
+      "grok/mariages-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/mariages-ouverture-640.webp": 35844,
+      "grok/mariages-ouverture-1280.webp": 102656,
+      "grok/mariages-ouverture-1920.webp": 167232,
+      "grok/mariages-ouverture-mobile-640.webp": 77690,
+      "grok/mariages-ouverture-mobile-1080.webp": 153152
+    },
+    "media": "c.media({ nom: 'grok/mariages-ouverture', alt: \"Salle de mariage à l'heure bleue, longues tables dressées, guirlandes lumineuses et piste prête\", cadrage: '64% 57%', cadrageMobile: '63% 57%', sizes: '100vw', priorite: true })"
+  },
+  "grok/mariages-bal": {
+    "nom": "grok/mariages-bal",
+    "source": "recu/grok/mariages-bal.jpg",
+    "role": "section-fond",
+    "alt": "Premier slow des mariés dans la fumée lourde, vus de dos",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "705e95bc2945d147",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "54% 62%",
+    "sujet": {
+      "x": 21.9,
+      "y": 5.6,
+      "l": 65.6,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/mariages-bal-640.webp",
+      "grok/mariages-bal-1280.webp",
+      "grok/mariages-bal-1920.webp",
+      "grok/mariages-bal-2560.webp",
+      "grok/mariages-bal-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/mariages-bal-640.webp": 15878,
+      "grok/mariages-bal-1280.webp": 38888,
+      "grok/mariages-bal-1920.webp": 64190,
+      "grok/mariages-bal-2560.webp": 93822,
+      "grok/mariages-bal-mobile-640.webp": 30966
+    },
+    "media": "c.media({ nom: 'grok/mariages-bal', alt: \"Premier slow des mariés dans la fumée lourde, vus de dos\", cadrage: '54% 62%', cadrageMobile: '50% 62%', sizes: '100vw' })"
+  },
+  "grok/animations-ouverture": {
+    "nom": "grok/animations-ouverture",
+    "source": "recu/grok/animations-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Faisceaux de lyres, laser et étincelles froides sur une piste vide",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "50af25289e0bde28",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 54%"
+    },
+    "cadrage": "65% 58%",
+    "sujet": {
+      "x": 40.6,
+      "y": 18.2,
+      "l": 50,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.9,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/animations-ouverture-640.webp",
+      "grok/animations-ouverture-1280.webp",
+      "grok/animations-ouverture-1920.webp",
+      "grok/animations-ouverture-mobile-640.webp",
+      "grok/animations-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/animations-ouverture-640.webp": 20042,
+      "grok/animations-ouverture-1280.webp": 66510,
+      "grok/animations-ouverture-1920.webp": 114952,
+      "grok/animations-ouverture-mobile-640.webp": 56714,
+      "grok/animations-ouverture-mobile-1080.webp": 134402
+    },
+    "media": "c.media({ nom: 'grok/animations-ouverture', alt: \"Faisceaux de lyres, laser et étincelles froides sur une piste vide\", cadrage: '65% 58%', cadrageMobile: '50% 54%', sizes: '100vw', priorite: true })"
+  },
+  "grok/animations-vinyles": {
+    "nom": "grok/animations-vinyles",
+    "source": "recu/grok/animations-vinyles.jpg",
+    "role": "carte-service",
+    "alt": "Bacs en bois remplis de vinyles sous des guirlandes lumineuses",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fa89e91dcb601407",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "58% 47%",
+    "sujet": {
+      "x": 12.5,
+      "y": 14.5,
+      "l": 87.5,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/animations-vinyles-1168.webp"
+    ],
+    "poids": {
+      "grok/animations-vinyles-1168.webp": 72218
+    },
+    "media": "c.media({ nom: 'grok/animations-vinyles', alt: \"Bacs en bois remplis de vinyles sous des guirlandes lumineuses\", cadrage: '58% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/animations-video": {
+    "nom": "grok/animations-video",
+    "source": "recu/grok/animations-video.jpg",
+    "role": "carte-service",
+    "alt": "Caméra sur stabilisateur filmant la piste de danse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e05848da961d6ceb",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 12.5,
+      "y": 27.9,
+      "l": 75,
+      "h": 48.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 13,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/animations-video-1168.webp"
+    ],
+    "poids": {
+      "grok/animations-video-1168.webp": 56700
+    },
+    "media": "c.media({ nom: 'grok/animations-video', alt: \"Caméra sur stabilisateur filmant la piste de danse\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/animations-location": {
+    "nom": "grok/animations-location",
+    "source": "recu/grok/animations-location.jpg",
+    "role": "carte-service",
+    "alt": "Enceintes, caisson et pont lumière installés dans une salle vide",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f5452e2b009764d5",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "37% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 7.8,
+      "l": 81.3,
+      "h": 87.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 72,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/animations-location-1168.webp"
+    ],
+    "poids": {
+      "grok/animations-location-1168.webp": 75060
+    },
+    "media": "c.media({ nom: 'grok/animations-location', alt: \"Enceintes, caisson et pont lumière installés dans une salle vide\", cadrage: '37% 58%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/sabprod-atelier": {
+    "nom": "grok/sabprod-atelier",
+    "source": "recu/grok/sabprod-atelier.jpg",
+    "role": "section-fond",
+    "alt": "Atelier de gravure : planche de bois gravée au laser, fine fumée et chutes de bois",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4831298543b31171",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "56% 53%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/sabprod-atelier-640.webp",
+      "grok/sabprod-atelier-1280.webp",
+      "grok/sabprod-atelier-1920.webp",
+      "grok/sabprod-atelier-2560.webp",
+      "grok/sabprod-atelier-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/sabprod-atelier-640.webp": 24430,
+      "grok/sabprod-atelier-1280.webp": 65924,
+      "grok/sabprod-atelier-1920.webp": 107966,
+      "grok/sabprod-atelier-2560.webp": 152988,
+      "grok/sabprod-atelier-mobile-640.webp": 36384
+    },
+    "media": "c.media({ nom: 'grok/sabprod-atelier', alt: \"Atelier de gravure : planche de bois gravée au laser, fine fumée et chutes de bois\", cadrage: '56% 53%', cadrageMobile: '50% 53%', sizes: '100vw' })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "recu/grok/contact-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Carnet ouvert, casque de DJ et stylo sur une table en bois au crépuscule",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4206c6b52c9b479f",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 62%"
+    },
+    "cadrage": "68% 61%",
+    "sujet": {
+      "x": 9.4,
+      "y": 18.2,
+      "l": 90.6,
+      "h": 68.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-640.webp",
+      "grok/contact-ouverture-1280.webp",
+      "grok/contact-ouverture-1920.webp",
+      "grok/contact-ouverture-mobile-640.webp",
+      "grok/contact-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-640.webp": 26768,
+      "grok/contact-ouverture-1280.webp": 70506,
+      "grok/contact-ouverture-1920.webp": 114520,
+      "grok/contact-ouverture-mobile-640.webp": 40346,
+      "grok/contact-ouverture-mobile-1080.webp": 79170
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Carnet ouvert, casque de DJ et stylo sur une table en bois au crépuscule\", cadrage: '68% 61%', cadrageMobile: '46% 62%', sizes: '100vw', priorite: true })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Piste vide après la fête, un pied de micro seul dans la lumière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "68814ec381add308",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "67% 55%",
+    "sujet": {
+      "x": 43.8,
+      "y": 18.2,
+      "l": 53.1,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 25708,
+      "grok/page-404-1280.webp": 79746,
+      "grok/page-404-1920.webp": 132086
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Piste vide après la fête, un pied de micro seul dans la lumière\", cadrage: '67% 55%', sizes: '100vw' })"
+  },
+  "piste": {
+    "nom": "piste",
+    "source": "recu/site/spyderprod24-2.jpg",
+    "role": "galerie",
+    "alt": "Invités qui dansent sous les lyres pendant une soirée animée par Spyder",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "15e9932cd8969458",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 81.4,
+      "y": 24.7,
+      "l": 16.9,
+      "h": 17.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 567,
+      "top": 0,
+      "width": 1067,
+      "height": 1334,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 1067 px après recadrage)"
+    ],
+    "fichiers": [
+      "piste-1024.webp",
+      "piste-1168.webp",
+      "piste-1600.webp"
+    ],
+    "poids": {
+      "piste-1024.webp": 109672,
+      "piste-1168.webp": 123986,
+      "piste-1600.webp": 176570
+    },
+    "media": "c.media({ nom: 'piste', alt: \"Invités qui dansent sous les lyres pendant une soirée animée par Spyder\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "salle-violette": {
+    "nom": "salle-violette",
+    "source": "recu/site/spyderprod.jpg",
+    "role": "carte-service",
+    "alt": "Salle de réception éclairée en violet par Spyder, tables dressées",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "738b28928e3e9800",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 38.2,
+      "y": 21.8,
+      "l": 22.1,
+      "h": 56.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-violette-1168.webp"
+    ],
+    "poids": {
+      "salle-violette-1168.webp": 97142
+    },
+    "media": "c.media({ nom: 'salle-violette', alt: \"Salle de réception éclairée en violet par Spyder, tables dressées\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "stephane-sabine": {
+    "nom": "stephane-sabine",
+    "source": "recu/site/photobooth-bar-vyniles.jpg",
+    "role": "portrait",
+    "alt": "Stéphane, alias Spyder, et Sabine",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b828e08735b4cd69",
+    "ratio": "3:4",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "52% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 5.9,
+      "l": 85.5,
+      "h": 76.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 142,
+      "top": 0,
+      "width": 1001,
+      "height": 1334,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stephane-sabine-480.webp"
+    ],
+    "poids": {
+      "stephane-sabine-480.webp": 24490
+    },
+    "media": "c.media({ nom: 'stephane-sabine', alt: \"Stéphane, alias Spyder, et Sabine\", cadrage: '52% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "regie": {
+    "nom": "regie",
+    "source": "recu/site/photobooth-bar-vyniles-2.jpg",
+    "role": "carte-service",
+    "alt": "Spyder aux platines, la piste en face",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "21147343b166cdda",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 30.9,
+      "y": 12.4,
+      "l": 38.2,
+      "h": 80
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 290,
+      "width": 1842,
+      "height": 1151,
+      "source": [
+        1842,
+        1842
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "regie-1168.webp"
+    ],
+    "poids": {
+      "regie-1168.webp": 31020
+    },
+    "media": "c.media({ nom: 'regie', alt: \"Spyder aux platines, la piste en face\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "quiz-invites": {
+    "nom": "quiz-invites",
+    "source": "recu/site/jeux.jpg",
+    "role": "carte-service",
+    "alt": "Invités d'un mariage qui jouent au quiz, zapette en main",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3349c638b009a080",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 9.4,
+      "y": 14.3,
+      "l": 87.5,
+      "h": 67.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 2,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "quiz-invites-1168.webp"
+    ],
+    "poids": {
+      "quiz-invites-1168.webp": 59910
+    },
+    "media": "c.media({ nom: 'quiz-invites', alt: \"Invités d'un mariage qui jouent au quiz, zapette en main\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "quiz-invitees": {
+    "nom": "quiz-invitees",
+    "source": "recu/site/jeux-2.jpg",
+    "role": "carte-service",
+    "alt": "Invitées qui réagissent à une question du quiz",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "11332c6d27b4bd0f",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "61% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 1.4,
+      "l": 93.8,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 42,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "quiz-invitees-1168.webp"
+    ],
+    "poids": {
+      "quiz-invitees-1168.webp": 72284
+    },
+    "media": "c.media({ nom: 'quiz-invitees', alt: \"Invitées qui réagissent à une question du quiz\", cadrage: '61% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "maries-micro": {
+    "nom": "maries-micro",
+    "source": "recu/site/maxresdefault.webp",
+    "role": "vignette",
+    "alt": "Les mariés au micro pendant la soirée",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "4c7a6812109fc718",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 70%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 100,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 160,
+      "top": 0,
+      "width": 960,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maries-micro-640.webp",
+      "maries-micro-800.webp"
+    ],
+    "poids": {
+      "maries-micro-640.webp": 25082,
+      "maries-micro-800.webp": 32578
+    },
+    "media": "c.media({ nom: 'maries-micro', alt: \"Les mariés au micro pendant la soirée\", cadrage: '50% 70%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "etincelles-salle": {
+    "nom": "etincelles-salle",
+    "source": "recu/site/maxresdefault-2.webp",
+    "role": "vignette",
+    "alt": "Fontaines d'étincelles froides de part et d'autre des mariés",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "1be0869eefbb102c",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 25%",
+    "sujet": {
+      "x": 47.3,
+      "y": 9.4,
+      "l": 12,
+      "h": 67.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 122,
+      "top": 0,
+      "width": 960,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "etincelles-salle-640.webp",
+      "etincelles-salle-800.webp"
+    ],
+    "poids": {
+      "etincelles-salle-640.webp": 25798,
+      "etincelles-salle-800.webp": 34498
+    },
+    "media": "c.media({ nom: 'etincelles-salle', alt: \"Fontaines d'étincelles froides de part et d'autre des mariés\", cadrage: '50% 25%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "machines-etincelles": {
+    "nom": "machines-etincelles",
+    "source": "recu/site/materiel-4.jpg",
+    "role": "vignette",
+    "alt": "Deux machines à étincelles froides en marche",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e376207e2cec08df",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 2.9,
+      "y": 28.3,
+      "l": 94.5,
+      "h": 71.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 294,
+      "width": 1200,
+      "height": 900,
+      "source": [
+        1200,
+        1200
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1200 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "machines-etincelles-640.webp",
+      "machines-etincelles-800.webp"
+    ],
+    "poids": {
+      "machines-etincelles-640.webp": 29540,
+      "machines-etincelles-800.webp": 39372
+    },
+    "media": "c.media({ nom: 'machines-etincelles', alt: \"Deux machines à étincelles froides en marche\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "spybox": {
+    "nom": "spybox",
+    "source": "recu/site/spybox-salle.jpg",
+    "role": "carte-service",
+    "alt": "Le photobooth SpyBox, cadre en bois, installé dans une salle de mariage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "aa9600afe5eaa472",
+    "ratio": "16:10",
+    "largeurs": [
+      1017
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 105,
+      "width": 678,
+      "height": 424,
+      "source": [
+        678,
+        704
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168",
+      "678 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 678 px après recadrage)"
+    ],
+    "fichiers": [
+      "spybox-1017.webp"
+    ],
+    "poids": {
+      "spybox-1017.webp": 44576
+    },
+    "media": "c.media({ nom: 'spybox', alt: \"Le photobooth SpyBox, cadre en bois, installé dans une salle de mariage\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "spybox-ecran": {
+    "nom": "spybox-ecran",
+    "source": "recu/site/spybox-ecran.jpg",
+    "role": "vignette",
+    "alt": "Écran d'accueil du photobooth personnalisé au nom des mariés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f9ba1fc4b57a38d3",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "49% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 1.2,
+      "l": 87.5,
+      "h": 98.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 107,
+      "width": 734,
+      "height": 551,
+      "source": [
+        734,
+        704
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "734 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,09 fois (source de 734 px après recadrage)"
+    ],
+    "fichiers": [
+      "spybox-ecran-640.webp",
+      "spybox-ecran-800.webp"
+    ],
+    "poids": {
+      "spybox-ecran-640.webp": 32660,
+      "spybox-ecran-800.webp": 43072
+    },
+    "media": "c.media({ nom: 'spybox-ecran', alt: \"Écran d'accueil du photobooth personnalisé au nom des mariés\", cadrage: '49% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "sabine-marche": {
+    "nom": "sabine-marche",
+    "source": "recu/site/article-nouvelle-republique.jpg",
+    "role": "carte-service",
+    "alt": "Sabine sur son stand de marché, créations en bois gravé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d27327659915a45d",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 26,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1301
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sabine-marche-1168.webp"
+    ],
+    "poids": {
+      "sabine-marche-1168.webp": 161788
+    },
+    "media": "c.media({ nom: 'sabine-marche', alt: \"Sabine sur son stand de marché, créations en bois gravé\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "prod-textile": {
+    "nom": "prod-textile",
+    "source": "recu/site/produits.png",
+    "role": "produit",
+    "alt": "Sweats et t-shirts floqués en DTF",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "46af5f94507d18eb",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-textile-800.webp",
+      "prod-textile-1600.webp"
+    ],
+    "poids": {
+      "prod-textile-800.webp": 103184,
+      "prod-textile-1600.webp": 267920
+    },
+    "media": "c.media({ nom: 'prod-textile', alt: \"Sweats et t-shirts floqués en DTF\", cadrage: '46% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-coques": {
+    "nom": "prod-coques",
+    "source": "recu/site/produits-2.png",
+    "role": "produit",
+    "alt": "Coques de téléphone personnalisées avec photos",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cc82cdaf423a1ff1",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 58%",
+    "sujet": {
+      "x": 15.6,
+      "y": 0,
+      "l": 68.8,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-coques-800.webp",
+      "prod-coques-1600.webp"
+    ],
+    "poids": {
+      "prod-coques-800.webp": 125950,
+      "prod-coques-1600.webp": 270020
+    },
+    "media": "c.media({ nom: 'prod-coques', alt: \"Coques de téléphone personnalisées avec photos\", cadrage: '54% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-bois": {
+    "nom": "prod-bois",
+    "source": "recu/site/produits-3.png",
+    "role": "produit",
+    "alt": "Horloge, lampe et créations en bois découpé au laser",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d59001dd36df46d9",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-bois-800.webp",
+      "prod-bois-1600.webp"
+    ],
+    "poids": {
+      "prod-bois-800.webp": 106512,
+      "prod-bois-1600.webp": 246434
+    },
+    "media": "c.media({ nom: 'prod-bois', alt: \"Horloge, lampe et créations en bois découpé au laser\", cadrage: '48% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-planches": {
+    "nom": "prod-planches",
+    "source": "recu/site/partir-6.png",
+    "role": "produit",
+    "alt": "Planches apéro en bois gravées au laser",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cb9cee84c9dc9c32",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-planches-800.webp",
+      "prod-planches-1600.webp"
+    ],
+    "poids": {
+      "prod-planches-800.webp": 170046,
+      "prod-planches-1600.webp": 297498
+    },
+    "media": "c.media({ nom: 'prod-planches', alt: \"Planches apéro en bois gravées au laser\", cadrage: '44% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-bijoux": {
+    "nom": "prod-bijoux",
+    "source": "recu/site/produits-4.png",
+    "role": "produit",
+    "alt": "Boucles d'oreilles en bois, bracelet et pendentifs gravés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3e7e6623b4eeb740",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "43% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-bijoux-800.webp",
+      "prod-bijoux-1600.webp"
+    ],
+    "poids": {
+      "prod-bijoux-800.webp": 122278,
+      "prod-bijoux-1600.webp": 303442
+    },
+    "media": "c.media({ nom: 'prod-bijoux', alt: \"Boucles d'oreilles en bois, bracelet et pendentifs gravés\", cadrage: '43% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-paniers": {
+    "nom": "prod-paniers",
+    "source": "recu/site/produits-5.png",
+    "role": "produit",
+    "alt": "Paniers en bois ajouré avec rubans",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8002fd97e18dcca5",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-paniers-800.webp",
+      "prod-paniers-1600.webp"
+    ],
+    "poids": {
+      "prod-paniers-800.webp": 138248,
+      "prod-paniers-1600.webp": 262012
+    },
+    "media": "c.media({ nom: 'prod-paniers', alt: \"Paniers en bois ajouré avec rubans\", cadrage: '49% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-verre": {
+    "nom": "prod-verre",
+    "source": "recu/site/produits-6.png",
+    "role": "produit",
+    "alt": "Flûtes, verres et miroir gravés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ce14f5388debdf02",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-verre-800.webp",
+      "prod-verre-1600.webp"
+    ],
+    "poids": {
+      "prod-verre-800.webp": 88944,
+      "prod-verre-1600.webp": 205596
+    },
+    "media": "c.media({ nom: 'prod-verre', alt: \"Flûtes, verres et miroir gravés\", cadrage: '52% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-jeux": {
+    "nom": "prod-jeux",
+    "source": "recu/site/produits-7.png",
+    "role": "produit",
+    "alt": "Jeux de société en bois gravé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1af698b0034a8e3f",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-jeux-800.webp",
+      "prod-jeux-1600.webp"
+    ],
+    "poids": {
+      "prod-jeux-800.webp": 161142,
+      "prod-jeux-1600.webp": 306028
+    },
+    "media": "c.media({ nom: 'prod-jeux', alt: \"Jeux de société en bois gravé\", cadrage: '44% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-goodies": {
+    "nom": "prod-goodies",
+    "source": "recu/site/produits-8.png",
+    "role": "produit",
+    "alt": "Porte-clés, stylos en bambou et décapsuleurs gravés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "06fe8c9e9e00c44d",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-goodies-800.webp",
+      "prod-goodies-1600.webp"
+    ],
+    "poids": {
+      "prod-goodies-800.webp": 132336,
+      "prod-goodies-1600.webp": 265910
+    },
+    "media": "c.media({ nom: 'prod-goodies', alt: \"Porte-clés, stylos en bambou et décapsuleurs gravés\", cadrage: '55% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-mariage": {
+    "nom": "prod-mariage",
+    "source": "recu/site/produits-9.png",
+    "role": "produit",
+    "alt": "Pelle à gâteau, petits pots et éventail gravés pour un mariage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "253aac0e32aba31f",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-mariage-800.webp",
+      "prod-mariage-1600.webp"
+    ],
+    "poids": {
+      "prod-mariage-800.webp": 106172,
+      "prod-mariage-1600.webp": 258166
+    },
+    "media": "c.media({ nom: 'prod-mariage', alt: \"Pelle à gâteau, petits pots et éventail gravés pour un mariage\", cadrage: '53% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "prod-mugs": {
+    "nom": "prod-mugs",
+    "source": "recu/site/produits-10.png",
+    "role": "produit",
+    "alt": "Mugs personnalisés avec illustrations et prénoms",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4dafbc985ff209ab",
+    "ratio": "1:1",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 47%",
+    "sujet": {
+      "x": 6.3,
+      "y": 3.1,
+      "l": 93.7,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1254,
+      "height": 1254,
+      "source": [
+        1254,
+        1254
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1254 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1254 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-mugs-800.webp",
+      "prod-mugs-1600.webp"
+    ],
+    "poids": {
+      "prod-mugs-800.webp": 141818,
+      "prod-mugs-1600.webp": 295722
+    },
+    "media": "c.media({ nom: 'prod-mugs', alt: \"Mugs personnalisés avec illustrations et prénoms\", cadrage: '56% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "ape-porte-cles": {
+    "nom": "ape-porte-cles",
+    "source": "recu/site/colorier-prix-ape-2-3.png",
+    "role": "produit",
+    "alt": "Porte-clés en bois à colorier",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "36d49a65db149e1a",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 86,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-porte-cles-800.webp",
+      "ape-porte-cles-1600.webp"
+    ],
+    "poids": {
+      "ape-porte-cles-800.webp": 109490,
+      "ape-porte-cles-1600.webp": 264230
+    },
+    "media": "c.media({ nom: 'ape-porte-cles', alt: \"Porte-clés en bois à colorier\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ape-magnets": {
+    "nom": "ape-magnets",
+    "source": "recu/site/colorier-prix-ape-3-2.png",
+    "role": "produit",
+    "alt": "Magnets en bois à colorier",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8838e8cce60bc90c",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 70,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-magnets-800.webp",
+      "ape-magnets-1600.webp"
+    ],
+    "poids": {
+      "ape-magnets-800.webp": 112946,
+      "ape-magnets-1600.webp": 267016
+    },
+    "media": "c.media({ nom: 'ape-magnets', alt: \"Magnets en bois à colorier\", cadrage: '50% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ape-dessous-de-verre": {
+    "nom": "ape-dessous-de-verre",
+    "source": "recu/site/colorier-prix-ape-2-4.png",
+    "role": "produit",
+    "alt": "Dessous de verre en bois à colorier",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "33224c8e7b0700aa",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 24,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-dessous-de-verre-800.webp",
+      "ape-dessous-de-verre-1600.webp"
+    ],
+    "poids": {
+      "ape-dessous-de-verre-800.webp": 132808,
+      "ape-dessous-de-verre-1600.webp": 269712
+    },
+    "media": "c.media({ nom: 'ape-dessous-de-verre', alt: \"Dessous de verre en bois à colorier\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ape-clips": {
+    "nom": "ape-clips",
+    "source": "recu/site/prix-ape-5-00-2.png",
+    "role": "produit",
+    "alt": "Clips à pain en bois en forme d'animaux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e17343e156c28b63",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 39,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-clips-800.webp",
+      "ape-clips-1600.webp"
+    ],
+    "poids": {
+      "ape-clips-800.webp": 78802,
+      "ape-clips-1600.webp": 197684
+    },
+    "media": "c.media({ nom: 'ape-clips', alt: \"Clips à pain en bois en forme d'animaux\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ape-jetons": {
+    "nom": "ape-jetons",
+    "source": "recu/site/prix-ape-5-00-4.png",
+    "role": "produit",
+    "alt": "Jetons de caddie personnalisés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "891ae0079ba2f0fb",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 101,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-jetons-800.webp",
+      "ape-jetons-1600.webp"
+    ],
+    "poids": {
+      "ape-jetons-800.webp": 112340,
+      "ape-jetons-1600.webp": 271078
+    },
+    "media": "c.media({ nom: 'ape-jetons', alt: \"Jetons de caddie personnalisés\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ape-etuis": {
+    "nom": "ape-etuis",
+    "source": "recu/site/prix-ape-5-00-3.png",
+    "role": "produit",
+    "alt": "Étuis à lunettes en tissu imprimé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "99c6ac2d21761559",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 132,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-etuis-800.webp",
+      "ape-etuis-1600.webp"
+    ],
+    "poids": {
+      "ape-etuis-800.webp": 86012,
+      "ape-etuis-1600.webp": 237098
+    },
+    "media": "c.media({ nom: 'ape-etuis', alt: \"Étuis à lunettes en tissu imprimé\", cadrage: '50% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ape-gants": {
+    "nom": "ape-gants",
+    "source": "recu/site/prix-ape-5-00.png",
+    "role": "produit",
+    "alt": "Gants de cuisine imprimés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "04ce3136a2f095b3",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 86,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-gants-800.webp",
+      "ape-gants-1600.webp"
+    ],
+    "poids": {
+      "ape-gants-800.webp": 96628,
+      "ape-gants-1600.webp": 298916
+    },
+    "media": "c.media({ nom: 'ape-gants', alt: \"Gants de cuisine imprimés\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ape-porte-cles-sublimes": {
+    "nom": "ape-porte-cles-sublimes",
+    "source": "recu/site/colorier-prix-ape-2-2.png",
+    "role": "produit",
+    "alt": "Porte-clés en bois sublimés en couleurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f1537933616fb2c2",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 101,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "ape-porte-cles-sublimes-800.webp",
+      "ape-porte-cles-sublimes-1600.webp"
+    ],
+    "poids": {
+      "ape-porte-cles-sublimes-800.webp": 102674,
+      "ape-porte-cles-sublimes-1600.webp": 250104
+    },
+    "media": "c.media({ nom: 'ape-porte-cles-sublimes', alt: \"Porte-clés en bois sublimés en couleurs\", cadrage: '50% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "logo-feeling": {
+    "nom": "logo-feeling",
+    "source": "recu/site/logo-clair.png",
+    "role": "logo-client",
+    "alt": "Le Feeling, karaoké et discothèque",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1e55e17394b12115",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "79% 34%",
+    "sujet": {
+      "x": 59.4,
+      "y": 31.6,
+      "l": 40.6,
+      "h": 5.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 1,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 1,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.94,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.9,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 706,
+      "source": [
+        1200,
+        706
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1920"
+    ],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "logo-feeling-640.webp",
+      "logo-feeling-1280.webp"
+    ],
+    "poids": {
+      "logo-feeling-640.webp": 23986,
+      "logo-feeling-1280.webp": 39676
+    },
+    "media": "c.media({ nom: 'logo-feeling', alt: \"Le Feeling, karaoké et discothèque\", cadrage: '79% 34%', sizes: '100vw' })"
+  },
+  "logo-sabprod": {
+    "nom": "logo-sabprod",
+    "source": "recu/site/logo-2.png",
+    "role": "logo-client",
+    "alt": "SabProd",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "260baa2654499918",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "44% 48%",
+    "sujet": {
+      "x": 3.1,
+      "y": 7.7,
+      "l": 93.8,
+      "h": 84.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 932,
+      "height": 378,
+      "source": [
+        932,
+        378
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1920"
+    ],
+    "avertissements": [
+      "agrandie 1,37 fois (source de 932 px après recadrage)"
+    ],
+    "fichiers": [
+      "logo-sabprod-640.webp",
+      "logo-sabprod-1280.webp"
+    ],
+    "poids": {
+      "logo-sabprod-640.webp": 17516,
+      "logo-sabprod-1280.webp": 37426
+    },
+    "media": "c.media({ nom: 'logo-sabprod', alt: \"SabProd\", cadrage: '44% 48%', sizes: '100vw' })"
+  },
+  "logo-clair": {
+    "nom": "logo-clair",
+    "source": "recu/marque/logo-clair.svg",
+    "role": "logo",
+    "alt": "Spyder Prod",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "d0e489f04022d2ca",
+    "largeurs": [],
+    "fichiers": [
+      "logo-clair.svg"
+    ],
+    "ratio": null,
+    "cadrage": null,
+    "faible": false,
+    "media": "c.media({ nom: 'logo-clair', alt: \"Spyder Prod\", sizes: '240px' })"
+  }
+}

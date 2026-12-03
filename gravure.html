@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gravure et flocage SabProd : planches, verres, textile, APE</title>
+<meta name="description" content="SabProd grave, découpe et floque : planches apéro dès 6 €, coques 16 €, textile DTF, verres, mugs, mariage, et une offre spéciale pour les APE.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://spyderprod-maquette.vercel.app/gravure">
+<style>:root{--fond:#070B1F;--texte:#EEF1F8;--voile-fond:#070B1F;--ouverture-fond:#070B1F;--menu-fond:#070B1F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-large.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#070B1F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spyder Prod">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Gravure et flocage SabProd : planches, verres, textile, APE">
+<meta property="og:description" content="SabProd grave, découpe et floque : planches apéro dès 6 €, coques 16 €, textile DTF, verres, mugs, mariage, et une offre spéciale pour les APE.">
+<meta property="og:url" content="https://spyderprod-maquette.vercel.app/gravure">
+<meta property="og:image" content="https://spyderprod-maquette.vercel.app/assets/partage/gravure-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Planche de bois gravée au laser dans l&#39;atelier">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Spyder Prod","description":"Animateur DJ à Tours et en Touraine depuis plus de 25 ans : mariages, anniversaires, soirées, photobooth, bar à vinyles, vidéo, jeux et location de matériel ; gravure et flocage avec SabProd.","url":"https://spyderprod-maquette.vercel.app/","telephone":"+33682172731","email":"contact@spyderprod.fr","areaServed":"Tours et sa région","founder":{"@type":"Person","name":"Stéphane Borde"},"sameAs":["https://www.facebook.com/spyderprod/","https://www.instagram.com/spyderprod_animdj"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="218" height="32"><span data-voile-libelle>Gravure</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-etincelle" aria-hidden="true"></span>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="326" height="48" data-ouverture-objet>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Animateur DJ · Tours</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Spyder Prod" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="163" height="24">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/animations" data-libelle="Animations">Animations</a></li><li><a href="/gravure" data-libelle="Gravure" aria-current="page">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/mariages" class="menu-lien" data-libelle="Mariages">Mariages</a></li><li style="--i:2"><a href="/animations" class="menu-lien" data-libelle="Animations">Animations</a></li><li style="--i:3"><a href="/gravure" class="menu-lien" data-libelle="Gravure" aria-current="page">Gravure</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33682172731">Appeler 06 82 17 27 31</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv--atelier fond-ivoire ecran" id="debut">
+  <div class="conteneur atelier-grille tgd" data-module="texte-grave-en-direct">
+    <div class="atelier-texte">
+      <p class="sur ouv-anim masque-ecran-tres-bas" data-anime="gsap">SabProd · gravure et flocage</p>
+      <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-masque"><span class="ouv-ligne">Gravé à</span></span> <span class="ouv-masque"><span class="ouv-ligne">votre prénom</span></span></h1>
+      <p class="ouv-intro ouv-anim masque-ecran-bas" data-anime="gsap">Sabine grave, découpe et floque : bois, verre, textile, mugs. Tapez un prénom, il se grave sur une planche apéro.</p>
+      <p class="ouv-info ouv-anim" data-info-cle data-anime="gsap"><span class="point-vif" aria-hidden="true"></span>Planche apéro dès 6 €</p>
+      <div class="ouv-anim" data-anime="gsap"><form class="tgd__form" action="#" autocomplete="off">
+        <div class="tgd__champ">
+          <label class="tgd__etiquette" for="tgd-texte">Votre prénom</label>
+          <div class="tgd__saisie">
+            <input class="tgd__entree" id="tgd-texte" name="texte" type="text" maxlength="40" placeholder="Votre prénom" spellcheck="false" aria-describedby="tgd-compteur">
+            <span class="tgd__compteur" id="tgd-compteur">0 / 16</span>
+          </div>
+        </div>
+        <fieldset class="tgd__groupe visuellement-cache"><legend>Finition</legend><div class="tgd__liste"><label class="tgd__choix"><input type="radio" name="style" value="grave" checked>Gravé au laser</label></div></fieldset>
+        <fieldset class="tgd__groupe visuellement-cache"><legend>Support</legend><div class="tgd__liste"><label class="tgd__choix"><input type="radio" name="support" value="plaque" data-article="une" data-libelle="planche" checked>Planche apéro</label></div></fieldset>
+        <div class="tgd__actions">
+          <a href="/contact?sujet=gravure#devis" class="bouton bouton--sombre" data-libelle="Contact" data-action-principale>Demander un devis à Sabine</a>
+          <button class="bouton bouton--contour" type="submit">Regraver</button>
+        </div>
+      </form></div>
+    </div>
+    <figure class="tgd__scene" data-iris-centre data-effet="gravure">
+      <canvas class="tgd__toile" aria-hidden="true"></canvas>
+      <p class="tgd__repli">Votre prénom, gravé au laser sur une planche en bois.</p>
+      <figcaption class="tgd__legende">Aperçu indicatif : le rendu réel dépend du bois.</figcaption>
+      <p class="tgd__annonce visuellement-cache" aria-live="polite"></p>
+    </figure>
+  </div>
+</section>
+<section class="catalogue fond-nuit bloc-page" id="creations">
+  <div class="conteneur">
+    <header class="tete-section">
+      <h2 data-anime="lignes">Les créations</h2>
+      <p data-anime>Chaque pièce se personnalise : prénom, date, dessin, photo. Devis sur demande.</p>
+    </header>
+    <div class="filtres" role="group" aria-label="Filtrer les créations" data-filtres>
+      <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout</button><button type="button" class="filtre" data-filtre="maison" aria-pressed="false">Maison</button><button type="button" class="filtre" data-filtre="mariage" aria-pressed="false">Mariage</button><button type="button" class="filtre" data-filtre="textile" aria-pressed="false">Textile</button><button type="button" class="filtre" data-filtre="cadeaux" aria-pressed="false">Cadeaux</button>
+    </div>
+    <ul class="produits" data-produits data-anime="cascade">
+      <li class="produit" data-cat="maison">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-planches-1600.webp" srcset="/assets/images/prod-planches-800.webp 800w, /assets/images/prod-planches-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Planches apéro" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Planches apéro</h3><p class="produit-prix" data-prix>Dès 6 €</p><p>Bois de bambou ou de hêtre, rondes, carrées ou rectangulaires, gravées au laser.</p></div>
+      </li><li class="produit" data-cat="cadeaux">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-coques-1600.webp" srcset="/assets/images/prod-coques-800.webp 800w, /assets/images/prod-coques-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Coques de téléphone" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Coques de téléphone</h3><p class="produit-prix" data-prix>16 €</p><p>Un visuel, un prénom ou une photo ; coque comprise.</p></div>
+      </li><li class="produit" data-cat="textile">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-textile-1600.webp" srcset="/assets/images/prod-textile-800.webp 800w, /assets/images/prod-textile-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Textile DTF et DTG" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Textile DTF et DTG</h3><p class="produit-prix" data-prix>Sur devis</p><p>T-shirts, sweats, vêtements de travail : impression colorée et résistante.</p></div>
+      </li><li class="produit" data-cat="mariage">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-verre-1600.webp" srcset="/assets/images/prod-verre-800.webp 800w, /assets/images/prod-verre-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Verres et miroirs" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Verres et miroirs</h3><p class="produit-prix" data-prix>Sur devis</p><p>Flûtes, verres à vin, chopes, miroirs : gravure fine ou flocage coloré.</p></div>
+      </li><li class="produit" data-cat="mariage">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-mariage-1600.webp" srcset="/assets/images/prod-mariage-800.webp 800w, /assets/images/prod-mariage-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Pour votre mariage" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Pour votre mariage</h3><p class="produit-prix" data-prix>Sur devis</p><p>Pelles à gâteau, petits pots, décorations de serviettes, éventails.</p></div>
+      </li><li class="produit" data-cat="cadeaux">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-mugs-1600.webp" srcset="/assets/images/prod-mugs-800.webp 800w, /assets/images/prod-mugs-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Mugs" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Mugs</h3><p class="produit-prix" data-prix>Sur devis</p><p>Une photo, une illustration ou un prénom.</p></div>
+      </li><li class="produit" data-cat="cadeaux">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-goodies-1600.webp" srcset="/assets/images/prod-goodies-800.webp 800w, /assets/images/prod-goodies-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Goodies" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Goodies</h3><p class="produit-prix" data-prix>Sur devis</p><p>Porte-clés, stylos en bambou, décapsuleurs en bois.</p></div>
+      </li><li class="produit" data-cat="cadeaux">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-bijoux-1600.webp" srcset="/assets/images/prod-bijoux-800.webp 800w, /assets/images/prod-bijoux-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Bijoux" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Bijoux</h3><p class="produit-prix" data-prix>Sur devis</p><p>Boucles d&#39;oreilles, pendentifs et bracelets gravés au laser.</p></div>
+      </li><li class="produit" data-cat="maison">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-paniers-1600.webp" srcset="/assets/images/prod-paniers-800.webp 800w, /assets/images/prod-paniers-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Paniers ajourés" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Paniers ajourés</h3><p class="produit-prix" data-prix>Sur devis</p><p>Découpés au laser, à garnir pour un cadeau.</p></div>
+      </li><li class="produit" data-cat="maison">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-bois-1600.webp" srcset="/assets/images/prod-bois-800.webp 800w, /assets/images/prod-bois-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Créations en bois" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Créations en bois</h3><p class="produit-prix" data-prix>Sur devis</p><p>Horloges, lampes et décorations découpées au laser.</p></div>
+      </li><li class="produit" data-cat="maison">
+        <figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/prod-jeux-1600.webp" srcset="/assets/images/prod-jeux-800.webp 800w, /assets/images/prod-jeux-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 23vw" alt="Jeux de société" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="produit-corps"><h3>Jeux de société</h3><p class="produit-prix" data-prix>Sur devis</p><p>Plateaux et jeux en bois gravé.</p></div>
+      </li>
+    </ul>
+    <p class="produits-vide" data-produits-vide hidden>Aucune création dans cette catégorie.</p>
+  </div>
+</section>
+<section class="ape fond-ivoire bloc-page" id="ape">
+  <div class="conteneur">
+    <div class="ape-tete">
+      <div>
+        <p class="sur">Associations de parents d&#39;élèves</p>
+        <h2 data-anime="lignes">Offre spéciale APE</h2>
+        <p data-anime>Kermesse, marché de Noël, fête de l&#39;école, cadeaux pour les enseignants, tombola : des objets à personnaliser, fabriqués localement, à revendre au profit de l&#39;école.</p>
+      </div>
+      <figure class="media ape-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logo-sabprod-1280.webp" srcset="/assets/images/logo-sabprod-640.webp 640w, /assets/images/logo-sabprod-1280.webp 1280w" sizes="220px" alt="SabProd" width="1280" height="519" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <div class="ape-grille">
+      <div class="ape-photos" data-anime="cascade">
+        <figure class="media ape-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ape-porte-cles-1600.webp" srcset="/assets/images/ape-porte-cles-800.webp 800w, /assets/images/ape-porte-cles-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 16vw" alt="Porte-clés en bois à colorier" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media ape-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ape-porte-cles-sublimes-1600.webp" srcset="/assets/images/ape-porte-cles-sublimes-800.webp 800w, /assets/images/ape-porte-cles-sublimes-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 16vw" alt="Porte-clés en bois sublimé en couleurs" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media ape-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ape-magnets-1600.webp" srcset="/assets/images/ape-magnets-800.webp 800w, /assets/images/ape-magnets-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 16vw" alt="Magnet en bois à colorier" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media ape-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ape-dessous-de-verre-1600.webp" srcset="/assets/images/ape-dessous-de-verre-800.webp 800w, /assets/images/ape-dessous-de-verre-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 16vw" alt="Dessous de verre en bois à colorier" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media ape-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ape-clips-1600.webp" srcset="/assets/images/ape-clips-800.webp 800w, /assets/images/ape-clips-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 16vw" alt="Clip à pain à colorier" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media ape-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ape-jetons-1600.webp" srcset="/assets/images/ape-jetons-800.webp 800w, /assets/images/ape-jetons-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 16vw" alt="Jeton de caddie" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+      <div>
+        <table class="ape-table">
+          <thead><tr><th scope="col">Article</th><th scope="col">Prix APE</th><th scope="col">Prix de vente conseillé</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Porte-clés en bois<span>À colorier</span></th><td data-prix>2,00 €</td><td data-prix>3,00 €</td></tr><tr><th scope="row">Porte-clés en bois<span>Sublimé en couleurs</span></th><td data-prix>3,00 €</td><td data-prix>4,00 €</td></tr><tr><th scope="row">Magnet en bois<span>À colorier</span></th><td data-prix>3,00 €</td><td data-prix>4,00 €</td></tr><tr><th scope="row">Magnet en bois<span>Sublimé en couleurs</span></th><td data-prix>4,00 €</td><td data-prix>5,00 €</td></tr><tr><th scope="row">Dessous de verre en bois<span>À colorier</span></th><td data-prix>2,00 €</td><td data-prix>3,00 €</td></tr><tr><th scope="row">Dessous de verre en bois<span>Sublimé en couleurs</span></th><td data-prix>3,00 €</td><td data-prix>4,00 €</td></tr><tr><th scope="row">Clip à pain<span>À colorier</span></th><td data-prix>1,50 €</td><td data-prix>2,50 €</td></tr><tr><th scope="row">Jeton de caddie</th><td data-prix>1,50 €</td><td data-prix>2,50 €</td></tr><tr><th scope="row">Étui à lunettes en tissu</th><td data-prix>3,00 €</td><td data-prix>4,00 €</td></tr><tr><th scope="row">Gant de cuisine</th><td data-prix>5,00 €</td><td data-prix>7,00 €</td></tr>
+          </tbody>
+        </table>
+        <p class="ape-note">Avec le dessin d&#39;un enfant : 3 € de plus par pièce.</p>
+        <p class="ape-note">Minimum 20 articles, plusieurs modèles par article. D&#39;autres projets à l&#39;étude sur demande.</p>
+        <p><a href="/contact?sujet=ape#devis" class="bouton bouton--sombre" data-libelle="Contact">Demander l&#39;offre APE</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="marches fond-nuit" id="marches">
+  <figure class="media marches-fond" data-grok style="--cadrage:60% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/sabprod-atelier-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/sabprod-atelier-1280.webp" srcset="/assets/images/grok/sabprod-atelier-640.webp 640w, /assets/images/grok/sabprod-atelier-1280.webp 1280w, /assets/images/grok/sabprod-atelier-1920.webp 1920w, /assets/images/grok/sabprod-atelier-2560.webp 2560w" sizes="100vw" alt="Atelier de gravure : planche gravée au laser" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur marches-grille">
+    <div>
+      <h2 data-anime="lignes">Sur les marchés de Noël</h2>
+      <p data-anime>Sabine et ses créations en Touraine, décembre 2026.</p>
+      <ul class="marches-liste" data-marches data-anime="cascade" data-avenir="À venir" data-passe="Passé" data-jour="Aujourd&#39;hui">
+        <li data-jours="2026-11-28|2026-11-29"><span class="marche-date">28 et 29 novembre</span><span class="marche-lieu">Monnaie et Reugny</span><span class="marche-statut" data-statut></span></li><li data-jours="2026-12-05|2026-12-12"><span class="marche-date">5 et 12 décembre</span><span class="marche-lieu">Semblançay et Truyes</span><span class="marche-statut" data-statut></span></li><li data-jours="2026-12-13"><span class="marche-date">13 décembre</span><span class="marche-lieu">Auzouer-en-Touraine</span><span class="marche-statut" data-statut></span></li><li data-jours="2026-12-18"><span class="marche-date">18 décembre</span><span class="marche-lieu">Nazelles-Négron</span><span class="marche-statut" data-statut></span></li><li data-jours="2026-12-20"><span class="marche-date">20 décembre</span><span class="marche-lieu">Montrésor</span><span class="marche-statut" data-statut></span></li>
+      </ul>
+    </div>
+    <figure class="media marches-photo" data-anime="rideau" style="--cadrage:72% 30%">
+  <picture>
+    <img src="/assets/images/sabine-marche-1168.webp" srcset="/assets/images/sabine-marche-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Sabine sur son stand de marché, entourée de créations en bois" width="1168" height="730" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="fin-bande fond-cyan" id="sabine">
+  <div class="conteneur">
+    <div>
+      <h2 data-anime="lignes">Écrire à Sabine</h2>
+      <p data-anime>Une idée, un cadeau, une série pour une association : Sabine vous répond.</p>
+      <p class="sabine-coord" data-anime><a href="tel:+33674173180">06 74 17 31 80</a> · <a class="courriel" href="mailto:contact@sabprod.fr">contact@sabprod.fr</a> · <a href="https://www.etsy.com/fr/shop/SabProd37" target="_blank" rel="noopener">La boutique en ligne SabProd37<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    </div>
+    <p data-anime><a href="/contact?sujet=gravure#devis" class="bouton bouton--sombre" data-libelle="Contact">Demander un devis à Sabine</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="Spyder Prod" width="218" height="32" loading="lazy">
+      <p>Tours et sa région</p>
+    </div>
+    <div>
+      <p><strong>Spyder, DJ et animations</strong></p>
+      <p><a href="tel:+33682172731">06 82 17 27 31</a><br><a class="courriel" href="mailto:contact@spyderprod.fr">contact@spyderprod.fr</a></p>
+      <p><strong>Sabine, gravure et flocage</strong></p>
+      <p><a href="tel:+33674173180">06 74 17 31 80</a><br><a class="courriel" href="mailto:contact@sabprod.fr">contact@sabprod.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/animations" data-libelle="Animations">Animations</a></li><li><a href="/gravure" data-libelle="Gravure" aria-current="page">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Spyder</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/spyderprod/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.instagram.com/spyderprod_animdj" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.etsy.com/fr/shop/SabProd37" target="_blank" rel="noopener">Boutique SabProd sur Etsy<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p>
+    <p>Stéphane Borde · SIRET 510 361 645 00029</p>
+    <p>Maquette de démonstration : formulaires et quiz simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33682172731">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

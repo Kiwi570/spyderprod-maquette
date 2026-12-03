@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Animations : photobooth, bar à vinyles, vidéo, jeux, location</title>
+<meta name="description" content="Photobooth SpyBox dès 149 €, bar à vinyles dès 250 €, film de mariage dès 300 €, quiz à 20 zapettes, effets et location de matériel dès 50 €.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://spyderprod-maquette.vercel.app/animations">
+<style>:root{--fond:#070B1F;--texte:#EEF1F8;--voile-fond:#070B1F;--ouverture-fond:#070B1F;--menu-fond:#070B1F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-large.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#070B1F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spyder Prod">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Animations : photobooth, bar à vinyles, vidéo, jeux, location">
+<meta property="og:description" content="Photobooth SpyBox dès 149 €, bar à vinyles dès 250 €, film de mariage dès 300 €, quiz à 20 zapettes, effets et location de matériel dès 50 €.">
+<meta property="og:url" content="https://spyderprod-maquette.vercel.app/animations">
+<meta property="og:image" content="https://spyderprod-maquette.vercel.app/assets/partage/animations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faisceaux de lyres et étincelles froides sur une piste vide">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Spyder Prod","description":"Animateur DJ à Tours et en Touraine depuis plus de 25 ans : mariages, anniversaires, soirées, photobooth, bar à vinyles, vidéo, jeux et location de matériel ; gravure et flocage avec SabProd.","url":"https://spyderprod-maquette.vercel.app/","telephone":"+33682172731","email":"contact@spyderprod.fr","areaServed":"Tours et sa région","founder":{"@type":"Person","name":"Stéphane Borde"},"sameAs":["https://www.facebook.com/spyderprod/","https://www.instagram.com/spyderprod_animdj"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="218" height="32"><span data-voile-libelle>Animations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-etincelle" aria-hidden="true"></span>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="326" height="48" data-ouverture-objet>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Animateur DJ · Tours</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Spyder Prod" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="163" height="24">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/animations" data-libelle="Animations" aria-current="page">Animations</a></li><li><a href="/gravure" data-libelle="Gravure">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/mariages" class="menu-lien" data-libelle="Mariages">Mariages</a></li><li style="--i:2"><a href="/animations" class="menu-lien" data-libelle="Animations" aria-current="page">Animations</a></li><li style="--i:3"><a href="/gravure" class="menu-lien" data-libelle="Gravure">Gravure</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33682172731">Appeler 06 82 17 27 31</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv--index ecran" id="debut">
+  <div class="conteneur index-grille">
+    <div class="index-texte">
+      <p class="sur ouv-anim masque-ecran-tres-bas" data-anime="gsap">Animations</p>
+      <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-masque"><span class="ouv-ligne">Tout ce qui fait</span></span> <span class="ouv-masque"><span class="ouv-ligne">une soirée</span></span></h1>
+      <p class="ouv-intro ouv-anim masque-ecran-bas" data-anime="gsap">Chaque animation se réserve seule ou avec le DJ. Prix de départ, devis gratuit.</p>
+      <ol class="index-liste ouv-anim" data-anime="gsap">
+        <li><a href="#effets"><span class="index-nom">DJ, son et lumière</span><span class="index-prix" data-prix>Sur devis</span></a></li><li><a href="#photobooth"><span class="index-nom">Photobooth SpyBox</span><span class="index-prix" data-prix>Dès 149 €</span></a></li><li><a href="#vinyles"><span class="index-nom">Bar à vinyles</span><span class="index-prix" data-prix>Dès 250 €</span></a></li><li><a href="#video"><span class="index-nom">Film de mariage</span><span class="index-prix" data-prix>Dès 300 €</span></a></li><li><a href="#jeux"><span class="index-nom">Quiz et jeux</span><span class="index-prix" data-prix>Sur devis</span></a></li><li><a href="#location"><span class="index-nom">Location de matériel</span><span class="index-prix" data-prix>Dès 50 €</span></a></li>
+      </ol>
+      <p class="ouv-actions ouv-anim" data-anime="gsap"><a href="/contact#devis" class="bouton" data-libelle="Contact" data-action-principale>Composer ma soirée</a><span class="ouv-info" data-info-cle><span class="point-vif" aria-hidden="true"></span>Devis gratuit</span></p>
+    </div>
+    <figure class="media index-media" data-grok data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:55% 55%;--cadrage-mobile:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/animations-ouverture-mobile-640.webp 640w, /assets/images/grok/animations-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 42vw">
+    <img src="/assets/images/grok/animations-ouverture-1280.webp" srcset="/assets/images/grok/animations-ouverture-640.webp 640w, /assets/images/grok/animations-ouverture-1280.webp 1280w, /assets/images/grok/animations-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 42vw" alt="Faisceaux de lyres et étincelles froides sur une piste vide" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="pb fond-ivoire bloc-page" id="photobooth">
+  <div class="conteneur pb-grille">
+    <div class="pb-visuels">
+      <figure class="media pb-media" data-anime="rideau" style="--cadrage:45% 45%">
+  <picture>
+    <img src="/assets/images/spybox-1017.webp" srcset="/assets/images/spybox-1017.webp 1017w" sizes="(max-width: 760px) 100vw, 40vw" alt="Le photobooth SpyBox, cadre en bois, dans une salle de mariage" width="1017" height="636" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media pb-vignette" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/spybox-ecran-800.webp" srcset="/assets/images/spybox-ecran-640.webp 640w, /assets/images/spybox-ecran-800.webp 800w" sizes="200px" alt="Écran d&#39;accueil du photobooth au nom des mariés" width="800" height="601" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <div class="pb-texte">
+      <h2 data-anime="lignes">Photobooth SpyBox</h2>
+      <p data-anime>Un cadre en bois, un écran tactile et deux lampes : vos invités se photographient du vin d&#39;honneur jusqu&#39;en fin de soirée. L&#39;écran d&#39;accueil porte vos prénoms.</p>
+      <h3 class="petit-titre">Formules</h3>
+      <ul class="formules" data-anime="cascade">
+        <li><strong class="formule-prix" data-prix>149 €</strong><span class="formule-titre">Photos digitales illimitées</span><span class="formule-texte">Toutes les photos sur un serveur partagé.</span></li><li><strong class="formule-prix" data-prix>249 €</strong><span class="formule-titre">Tirages instantanés</span><span class="formule-texte">150 tirages 10 × 15 ; 150 de plus pour 50 €.</span></li><li><strong class="formule-prix" data-prix>99 €</strong><span class="formule-titre">Livre d&#39;or vidéo</span><span class="formule-texte">Vos invités enregistrent un court message ; vous recevez les vidéos brutes par un lien.</span></li>
+      </ul>
+      <div class="pb-colonnes">
+        <div>
+          <h3 class="petit-titre">Options</h3>
+          <ul class="options"><li><span>Montage de toutes les vidéos, livré sous 8 jours</span><strong data-prix>49 €</strong></li><li><span>Cadre et contour photo personnalisés</span><strong data-prix>25 €</strong></li><li><span>Installation avec un fond au choix</span><strong data-prix>15 €</strong></li><li><span>Accessoires</span><strong data-prix>15 €</strong></li></ul>
+        </div>
+        <div>
+          <h3 class="petit-titre">Inclus dans toutes les formules</h3>
+          <ul class="inclus"><li>Photos digitales illimitées</li><li>Votre texte en surimpression, à choisir dans le catalogue</li><li>1 à 4 poses par tirage 10 × 15, impression rapide</li><li>Couleur, sépia ou noir et blanc</li><li>Photos et vidéos à télécharger par un lien</li><li>Assistance sur place ou à distance toute la soirée</li><li>En service du vin d&#39;honneur jusqu&#39;en fin de soirée</li></ul>
+        </div>
+      </div>
+      <p><a href="/contact?options=photobooth#devis" class="bouton bouton--sombre" data-libelle="Contact">Réserver la SpyBox</a></p>
+    </div>
+  </div>
+</section>
+<section class="vinyles fond-nuit bloc-page" id="vinyles">
+  <div class="conteneur vinyles-grille">
+    <div class="vinyles-texte">
+      <p class="prix-tag" data-prix>Dès 250 €</p>
+      <h2 data-anime="lignes">Bar à vinyles</h2>
+      <p data-anime>Plus de 500 disques 33 et 45 tours : rock, disco, variété française, pop, funk. Chacun fouille dans les bacs comme autrefois, choisit son vinyle, et Spyder le fait tourner.</p>
+      <p data-anime><a href="/contact?options=vinyles#devis" class="lien-fleche" data-libelle="Contact">Composer ma soirée</a></p>
+    </div>
+    <figure class="media vinyles-media" data-grok data-fx="zoom" style="--cadrage:62% 50%">
+  <picture>
+    <img src="/assets/images/grok/animations-vinyles-1168.webp" srcset="/assets/images/grok/animations-vinyles-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 58vw" alt="Bacs en bois remplis de vinyles et platine sous les lumières" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="video fond-ivoire bloc-page" id="video">
+  <div class="conteneur video-grille">
+    <figure class="media video-media" data-grok data-anime="rideau" style="--cadrage:40% 50%">
+  <picture>
+    <img src="/assets/images/grok/animations-video-1168.webp" srcset="/assets/images/grok/animations-video-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Caméra sur stabilisateur face à la piste" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="video-texte">
+      <p class="prix-tag" data-prix>Dès 300 €</p>
+      <h2 data-anime="lignes">Film de mariage</h2>
+      <p data-anime>Un film élégant et cinématographique qui raconte votre journée et fait revivre son ambiance.</p>
+      <div class="livre-or" data-anime>
+        <figure class="media livre-vignette" style="--cadrage:50% 35%">
+  <picture>
+    <img src="/assets/images/maries-micro-800.webp" srcset="/assets/images/maries-micro-640.webp 640w, /assets/images/maries-micro-800.webp 800w" sizes="160px" alt="Les mariés au micro pendant la soirée" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p>Le livre d&#39;or vidéo : vos invités laissent un message de quelques secondes. 99 €, et 49 € pour le montage de toutes les vidéos.</p>
+      </div>
+      <p data-anime><a class="lien-fleche" href="https://www.youtube.com/watch?v=4UVpM7qb2sY" target="_blank" rel="noopener">Voir un extrait sur YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    </div>
+  </div>
+</section>
+<section class="jeux fond-nuit bloc-page" id="jeux">
+  <div class="conteneur">
+    <header class="tete-section">
+      <h2 data-anime="lignes">Le quiz et les jeux</h2>
+      <p data-anime>Deux ou trois jeux modernes pendant le repas, si vous le voulez : on les choisit ensemble.</p>
+    </header>
+    <div class="jeux-grille">
+      <div class="jeux-photos">
+        <figure class="media jeux-photo" data-fx="parallaxe" data-fx-force="6" style="--cadrage:55% 45%">
+  <picture>
+    <img src="/assets/images/quiz-invites-1168.webp" srcset="/assets/images/quiz-invites-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Invités d&#39;un mariage qui jouent au quiz" width="1168" height="730" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figure class="media jeux-photo" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/quiz-invitees-1168.webp" srcset="/assets/images/quiz-invitees-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Invitées qui réagissent à une question du quiz" width="1168" height="730" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+      <ul class="jeux-liste" data-anime="cascade">
+        <li><h3>Le quiz interactif</h3><p>Culture générale ou blind test, avec 20 zapettes professionnelles sans fil : en équipe, en duo ou en solo, réponses A, B, C, D ou au buzzer, sur grand écran. Vidéoprojecteur fourni.</p><p><a href="/#quiz" class="lien-fleche" data-libelle="Accueil">Essayer le quiz</a></p></li>
+        <li><h3>Les 12 mois</h3><p>Des chaises musicales revisitées : à chaque tour, une chaise de moins et un objet à trouver dans la salle. Gages pour les éliminés, duel final.</p></li>
+        <li><h3>Elle et lui</h3><p>Les mariés dos à dos, une pancarte dans chaque main : se connaissent-ils vraiment ?</p></li>
+        <li><h3>Le karaoké</h3><p>Un large catalogue, à choisir souvent table par table. Vidéoprojecteur et écran nécessaires.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="effets fond-ivoire bloc-page" id="effets">
+  <div class="conteneur effets-grille">
+    <div class="effets-texte">
+      <h2 data-anime="lignes">Son, lumière, étincelles</h2>
+      <p data-anime>Le matériel de Spyder, réglé pour la salle et la soirée.</p>
+      <div class="effets-listes">
+        <div><h3 class="petit-titre">Le son</h3><ul class="inclus" data-anime="cascade"><li>Contrôleur Denon DJ Prime 4</li><li>2 enceintes amplifiées de 1 000 W RMS</li><li>Caisson de basses de 1 500 W</li><li>2 colonnes de 500 W RMS</li><li>2 micros, à main et serre-tête</li></ul></div>
+        <div><h3 class="petit-titre">La lumière et les effets</h3><ul class="inclus" data-anime="cascade"><li>Machine à étincelles froides</li><li>Machine à fumée lourde de 2 000 W</li><li>2 geysers, lyres beam et gobo</li><li>Laser RGB, lumière UV, bulles</li><li>Pilotage DMX par ordinateur</li></ul></div>
+      </div>
+    </div>
+    <div class="effets-photos">
+      <figure class="media effets-photo" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/machines-etincelles-800.webp" srcset="/assets/images/machines-etincelles-640.webp 640w, /assets/images/machines-etincelles-800.webp 800w" sizes="(max-width: 760px) 50vw, 20vw" alt="Deux machines à étincelles froides en marche" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media effets-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/etincelles-salle-800.webp" srcset="/assets/images/etincelles-salle-640.webp 640w, /assets/images/etincelles-salle-800.webp 800w" sizes="(max-width: 760px) 50vw, 20vw" alt="Fontaines d&#39;étincelles froides de part et d&#39;autre des mariés" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="location fond-nuit bloc-page" id="location">
+  <div class="conteneur location-grille">
+    <figure class="media location-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/grok/animations-location-1168.webp" srcset="/assets/images/grok/animations-location-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 55vw" alt="Enceintes, caisson et pont lumière installés dans une salle vide" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="location-texte">
+      <p class="prix-tag" data-prix>Dès 50 €</p>
+      <h2 data-anime="lignes">Location de matériel</h2>
+      <p data-anime>Pour une fête sans DJ : enceinte et caisson, lumières, pont, console Bluetooth, contrôleur DJ, PC, deux micros, machine à fumée, geyser. En option : étincelles froides, fumée lourde, vidéoprojecteur et écran.</p>
+      <p class="location-info" data-anime>Livraison, installation et désinstallation selon disponibilité.</p>
+      <p data-anime><a href="/contact?options=location#devis" class="bouton" data-libelle="Contact">Demander la location</a></p>
+    </div>
+  </div>
+</section>
+<section class="fin-carte fond-ivoire" id="composer">
+  <div class="conteneur">
+    <div class="carte-fin" data-anime>
+      <div>
+        <h2>Composez votre soirée</h2>
+        <p>Cochez les animations qui vous tentent : Spyder vous répond avec un devis.</p>
+      </div>
+      <a href="/contact#devis" class="bouton" data-libelle="Contact">Composer ma soirée</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="Spyder Prod" width="218" height="32" loading="lazy">
+      <p>Tours et sa région</p>
+    </div>
+    <div>
+      <p><strong>Spyder, DJ et animations</strong></p>
+      <p><a href="tel:+33682172731">06 82 17 27 31</a><br><a class="courriel" href="mailto:contact@spyderprod.fr">contact@spyderprod.fr</a></p>
+      <p><strong>Sabine, gravure et flocage</strong></p>
+      <p><a href="tel:+33674173180">06 74 17 31 80</a><br><a class="courriel" href="mailto:contact@sabprod.fr">contact@sabprod.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/animations" data-libelle="Animations" aria-current="page">Animations</a></li><li><a href="/gravure" data-libelle="Gravure">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Spyder</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/spyderprod/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.instagram.com/spyderprod_animdj" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.etsy.com/fr/shop/SabProd37" target="_blank" rel="noopener">Boutique SabProd sur Etsy<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p>
+    <p>Stéphane Borde · SIRET 510 361 645 00029</p>
+    <p>Maquette de démonstration : formulaires et quiz simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33682172731">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

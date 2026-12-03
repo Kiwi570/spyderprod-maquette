@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spyder Prod : animateur DJ à Tours, mariages et soirées</title>
+<meta name="description" content="Animateur DJ à Tours depuis plus de 25 ans : mariages, anniversaires, soirées. Photobooth, bar à vinyles, vidéo, quiz à 20 zapettes, location de matériel.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://spyderprod-maquette.vercel.app/">
+<style>:root{--fond:#070B1F;--texte:#EEF1F8;--voile-fond:#070B1F;--ouverture-fond:#070B1F;--menu-fond:#070B1F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-large.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#070B1F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spyder Prod">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Spyder Prod : animateur DJ à Tours, mariages et soirées">
+<meta property="og:description" content="Animateur DJ à Tours depuis plus de 25 ans : mariages, anniversaires, soirées. Photobooth, bar à vinyles, vidéo, quiz à 20 zapettes, location de matériel.">
+<meta property="og:url" content="https://spyderprod-maquette.vercel.app/">
+<meta property="og:image" content="https://spyderprod-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spyder Prod, animateur DJ à Tours : la piste dans les faisceaux bleus">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Spyder Prod","description":"Animateur DJ à Tours et en Touraine depuis plus de 25 ans : mariages, anniversaires, soirées, photobooth, bar à vinyles, vidéo, jeux et location de matériel ; gravure et flocage avec SabProd.","url":"https://spyderprod-maquette.vercel.app/","telephone":"+33682172731","email":"contact@spyderprod.fr","areaServed":"Tours et sa région","founder":{"@type":"Person","name":"Stéphane Borde"},"sameAs":["https://www.facebook.com/spyderprod/","https://www.instagram.com/spyderprod_animdj"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="218" height="32"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-etincelle" aria-hidden="true"></span>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="326" height="48" data-ouverture-objet>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Animateur DJ · Tours</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Spyder Prod" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-clair.svg" alt="" width="163" height="24">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/animations" data-libelle="Animations">Animations</a></li><li><a href="/gravure" data-libelle="Gravure">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/mariages" class="menu-lien" data-libelle="Mariages">Mariages</a></li><li style="--i:2"><a href="/animations" class="menu-lien" data-libelle="Animations">Animations</a></li><li style="--i:3"><a href="/gravure" class="menu-lien" data-libelle="Gravure">Gravure</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33682172731">Appeler 06 82 17 27 31</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv--accueil ecran" id="debut">
+  <figure class="media ouv-fond" data-grok data-iris-centre data-etincelles="76x79|87x80" data-etincelles-mobile="80x78|93x76" style="--cadrage:70% 62%;--cadrage-mobile:50% 64%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1280.webp 1280w, /assets/images/grok/accueil-ouverture-1920.webp 1920w" sizes="100vw" alt="Piste de danse d&#39;un mariage la nuit, faisceaux bleus et fontaines d&#39;étincelles" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <canvas class="etincelles" data-effet="etincelles" data-souris data-audit-ignorer aria-hidden="true"></canvas>
+  <div class="ouv-texte conteneur">
+    <p class="sur ouv-anim masque-ecran-tres-bas" data-anime="gsap">Animateur DJ · Tours et sa région</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-masque"><span class="ouv-ligne">Votre soirée,</span></span> <span class="ouv-masque"><span class="ouv-ligne">jusqu&#39;au bout</span></span> <span class="ouv-masque"><span class="ouv-ligne">de la nuit</span></span></h1>
+    <p class="ouv-intro ouv-anim masque-ecran-bas" data-anime="gsap">Mariages, anniversaires, soirées : Spyder anime vos événements depuis plus de 25 ans, avec le son, la lumière et les jeux.</p>
+    <p class="ouv-actions ouv-anim" data-anime="gsap">
+      <a href="/contact#devis" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander un devis</a>
+      <a class="bouton bouton--contour masque-ecran-tres-bas" href="#quiz">Jouer au quiz</a>
+    </p>
+    <p class="ouv-info ouv-anim" data-info-cle data-anime="gsap"><span class="point-vif" aria-hidden="true"></span>Au Feeling, jeudi et vendredi dès 22 h</p>
+  </div>
+</section>
+<section class="spyder fond-nuit" id="spyder">
+  <div class="conteneur spyder-grille">
+    <div class="spyder-texte">
+      <h2 data-anime="lignes">Spyder, c&#39;est Stéphane</h2>
+      <p data-anime>Depuis plus de 25 ans, Stéphane Borde, alias Spyder, anime mariages, anniversaires et soirées en Touraine. Il prépare la soirée avec vous, lit la piste et garde du matériel de secours pour chaque appareil. À ses côtés, Sabine grave et floque sous le nom de SabProd.</p>
+      <p data-anime><a href="/mariages" class="lien-fleche" data-libelle="Mariages">Préparer un mariage</a></p>
+    </div>
+    <figure class="media spyder-portrait" data-fx="parallaxe" data-fx-force="8" style="--cadrage:38% 30%">
+  <picture>
+    <img src="/assets/images/stephane-sabine-480.webp" srcset="/assets/images/stephane-sabine-480.webp 480w" sizes="(max-width: 760px) 100vw, 40vw" alt="Stéphane et Sabine" width="480" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <ul class="reperes" data-anime="cascade">
+      <li><strong>25 ans</strong><span>de soirées animées en Touraine</span></li>
+      <li><strong>4,9 sur 5</strong><span>moyenne de 43 avis, de 2019 à 2022</span></li>
+      <li><strong>Jeudi, vendredi</strong><span>aux platines du Feeling, dès 22 h</span></li>
+    </ul>
+  </div>
+</section>
+<section class="anims fond-ivoire" id="animations">
+  <div class="conteneur">
+    <header class="tete-section">
+      <h2 data-anime="lignes">Tout pour votre soirée</h2>
+      <p data-anime>Chaque animation se réserve seule ou avec le DJ. Les prix sont des prix de départ ; le devis est gratuit.</p>
+    </header>
+    <ul class="anims-grille" data-anime="cascade">
+      <li class="anim-carte anim-carte--dj">
+        <a href="/animations#effets" data-libelle="Animations" data-survol="incline" data-survol-force="4">
+          <figure class="media anim-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salle-violette-1168.webp" srcset="/assets/images/salle-violette-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 60vw" alt="Salle de réception éclairée en violet par Spyder" width="1168" height="730" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="anim-corps">
+            <span class="anim-titre">DJ, son et lumière</span>
+            <span class="anim-prix" data-prix>Sur devis</span>
+            <span class="anim-texte">Contrôleur Denon Prime 4, enceintes de 1 000 W, lyres, laser et machine à fumée. Fin vers 4 h.</span>
+          </span>
+        </a>
+      </li><li class="anim-carte anim-carte--photobooth">
+        <a href="/animations#photobooth" data-libelle="Animations" data-survol="incline" data-survol-force="4">
+          <figure class="media anim-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/spybox-1017.webp" srcset="/assets/images/spybox-1017.webp 1017w" sizes="(max-width: 760px) 100vw, 30vw" alt="Le photobooth SpyBox dans une salle de mariage" width="1017" height="636" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="anim-corps">
+            <span class="anim-titre">Photobooth SpyBox</span>
+            <span class="anim-prix" data-prix>Dès 149 €</span>
+            <span class="anim-texte">Photos illimitées, tirages instantanés en option, du vin d&#39;honneur à la fin de soirée.</span>
+          </span>
+        </a>
+      </li><li class="anim-carte anim-carte--vinyles">
+        <a href="/animations#vinyles" data-libelle="Animations" data-survol="incline" data-survol-force="4">
+          <figure class="media anim-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/animations-vinyles-1168.webp" srcset="/assets/images/grok/animations-vinyles-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Bacs de vinyles et platine sous les lumières" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="anim-corps">
+            <span class="anim-titre">Bar à vinyles</span>
+            <span class="anim-prix" data-prix>Dès 250 €</span>
+            <span class="anim-texte">Plus de 500 disques : chacun choisit le sien dans les bacs.</span>
+          </span>
+        </a>
+      </li><li class="anim-carte anim-carte--video">
+        <a href="/animations#video" data-libelle="Animations" data-survol="incline" data-survol-force="4">
+          <figure class="media anim-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/animations-video-1168.webp" srcset="/assets/images/grok/animations-video-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Caméra sur stabilisateur face à la piste" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="anim-corps">
+            <span class="anim-titre">Film de mariage</span>
+            <span class="anim-prix" data-prix>Dès 300 €</span>
+            <span class="anim-texte">Un film élégant de votre journée, et un livre d&#39;or vidéo.</span>
+          </span>
+        </a>
+      </li><li class="anim-carte anim-carte--jeux">
+        <a href="/animations#jeux" data-libelle="Animations" data-survol="incline" data-survol-force="4">
+          <figure class="media anim-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/quiz-invites-1168.webp" srcset="/assets/images/quiz-invites-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Invités qui jouent au quiz, zapette en main" width="1168" height="730" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="anim-corps">
+            <span class="anim-titre">Quiz et jeux</span>
+            <span class="anim-prix" data-prix>Sur devis</span>
+            <span class="anim-texte">Quiz à 20 zapettes, Les 12 mois, Elle et lui, karaoké.</span>
+          </span>
+        </a>
+      </li><li class="anim-carte anim-carte--location">
+        <a href="/animations#location" data-libelle="Animations" data-survol="incline" data-survol-force="4">
+          <figure class="media anim-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/animations-location-1168.webp" srcset="/assets/images/grok/animations-location-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Enceintes et pont lumière installés dans une salle vide" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="anim-corps">
+            <span class="anim-titre">Location de matériel</span>
+            <span class="anim-prix" data-prix>Dès 50 €</span>
+            <span class="anim-texte">Son, lumière, effets : livraison et installation selon disponibilité.</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="quiz fond-nuit" id="quiz" data-moment data-effet="quiz" aria-labelledby="quiz-titre" data-vbonne="Bonne réponse !" data-vrate="Raté !" data-vtemps="Temps écoulé !">
+  <figure class="media quiz-salle" data-grok style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/quiz-salle-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/quiz-salle-1280.webp" srcset="/assets/images/grok/quiz-salle-640.webp 640w, /assets/images/grok/quiz-salle-1280.webp 1280w, /assets/images/grok/quiz-salle-1920.webp 1920w, /assets/images/grok/quiz-salle-2560.webp 2560w" sizes="100vw" alt="Salle de réception dans la pénombre, invités de dos face à l&#39;écran" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="quiz-tete conteneur">
+    <h2 id="quiz-titre" data-anime="lignes">Le quiz de Spyder</h2>
+    <p class="masque-ecran-bas" data-anime>Vos invités y jouent avec 20 zapettes. À vous : quatre questions, quinze secondes chacune.</p>
+  </div>
+  <div class="quiz-scene">
+    <div class="quiz-faisceau" aria-hidden="true"></div>
+    <div class="quiz-ecran" data-quiz-ecran>
+      <div class="quiz-barre">
+        <span class="quiz-num" data-quiz-num>Question 1 sur 4</span>
+        <span class="quiz-chrono" aria-hidden="true"><span data-quiz-chrono></span></span>
+        <span class="quiz-points" data-quiz-points data-indicateur>0 / 4</span>
+        <button type="button" class="quiz-son" data-quiz-son aria-pressed="true" data-oui="Son : oui" data-non="Son : non">Son : oui</button>
+      </div>
+      <div class="quiz-q" data-quiz-q="0">
+        <p class="quiz-question">À quelle heure se termine une soirée animée par Spyder ?</p>
+        <div class="quiz-reponses" role="group" aria-label="À quelle heure se termine une soirée animée par Spyder ?">
+          <button type="button" class="quiz-rep quiz-rep--a" data-lettre="A"><span class="quiz-lettre" aria-hidden="true">A</span><span class="quiz-rep-texte">1 h, pile</span></button><button type="button" class="quiz-rep quiz-rep--b" data-lettre="B" data-bonne><span class="quiz-lettre" aria-hidden="true">B</span><span class="quiz-rep-texte">Vers 4 h</span></button><button type="button" class="quiz-rep quiz-rep--c" data-lettre="C"><span class="quiz-lettre" aria-hidden="true">C</span><span class="quiz-rep-texte">À midi, au brunch</span></button><button type="button" class="quiz-rep quiz-rep--d" data-lettre="D"><span class="quiz-lettre" aria-hidden="true">D</span><span class="quiz-rep-texte">Quand le DJ s&#39;endort</span></button>
+        </div>
+        <div class="quiz-info" data-quiz-info hidden>
+          <p class="quiz-verdict" data-quiz-verdict></p>
+          <p class="quiz-explication">Vers 4 h pour le forfait standard. Une à deux heures de plus si c&#39;est prévu au contrat, et jusqu&#39;à 5 ou 6 h si plus de dix personnes dansent encore, avec votre accord.</p>
+          <button type="button" class="bouton quiz-suite" data-quiz-suite>Question suivante</button>
+        </div>
+      </div><div class="quiz-q" data-quiz-q="1" hidden>
+        <p class="quiz-question">Avec combien de zapettes vos invités jouent-ils au quiz ?</p>
+        <div class="quiz-reponses" role="group" aria-label="Avec combien de zapettes vos invités jouent-ils au quiz ?">
+          <button type="button" class="quiz-rep quiz-rep--a" data-lettre="A"><span class="quiz-lettre" aria-hidden="true">A</span><span class="quiz-rep-texte">4</span></button><button type="button" class="quiz-rep quiz-rep--b" data-lettre="B"><span class="quiz-lettre" aria-hidden="true">B</span><span class="quiz-rep-texte">12</span></button><button type="button" class="quiz-rep quiz-rep--c" data-lettre="C" data-bonne><span class="quiz-lettre" aria-hidden="true">C</span><span class="quiz-rep-texte">20</span></button><button type="button" class="quiz-rep quiz-rep--d" data-lettre="D"><span class="quiz-lettre" aria-hidden="true">D</span><span class="quiz-rep-texte">Une par table</span></button>
+        </div>
+        <div class="quiz-info" data-quiz-info hidden>
+          <p class="quiz-verdict" data-quiz-verdict></p>
+          <p class="quiz-explication">20 zapettes sans fil : on joue en équipe, en duo ou en solo, en répondant A, B, C ou D, ou au buzzer, sur grand écran. Le vidéoprojecteur est fourni.</p>
+          <button type="button" class="bouton quiz-suite" data-quiz-suite>Question suivante</button>
+        </div>
+      </div><div class="quiz-q" data-quiz-q="2" hidden>
+        <p class="quiz-question">Combien de disques attendent dans les bacs du bar à vinyles ?</p>
+        <div class="quiz-reponses" role="group" aria-label="Combien de disques attendent dans les bacs du bar à vinyles ?">
+          <button type="button" class="quiz-rep quiz-rep--a" data-lettre="A"><span class="quiz-lettre" aria-hidden="true">A</span><span class="quiz-rep-texte">Une cinquantaine</span></button><button type="button" class="quiz-rep quiz-rep--b" data-lettre="B"><span class="quiz-lettre" aria-hidden="true">B</span><span class="quiz-rep-texte">150</span></button><button type="button" class="quiz-rep quiz-rep--c" data-lettre="C" data-bonne><span class="quiz-lettre" aria-hidden="true">C</span><span class="quiz-rep-texte">Plus de 500</span></button><button type="button" class="quiz-rep quiz-rep--d" data-lettre="D"><span class="quiz-lettre" aria-hidden="true">D</span><span class="quiz-rep-texte">Un seul, rayé</span></button>
+        </div>
+        <div class="quiz-info" data-quiz-info hidden>
+          <p class="quiz-verdict" data-quiz-verdict></p>
+          <p class="quiz-explication">Plus de 500 disques 33 et 45 tours : rock, disco, variété française, pop, funk. Chacun choisit le sien, Spyder le fait tourner. Dès 250 €.</p>
+          <button type="button" class="bouton quiz-suite" data-quiz-suite>Question suivante</button>
+        </div>
+      </div><div class="quiz-q" data-quiz-q="3" hidden>
+        <p class="quiz-question">Qu&#39;est-ce qui réserve votre date ?</p>
+        <div class="quiz-reponses" role="group" aria-label="Qu&#39;est-ce qui réserve votre date ?">
+          <button type="button" class="quiz-rep quiz-rep--a" data-lettre="A"><span class="quiz-lettre" aria-hidden="true">A</span><span class="quiz-rep-texte">Un coup de fil</span></button><button type="button" class="quiz-rep quiz-rep--b" data-lettre="B" data-bonne><span class="quiz-lettre" aria-hidden="true">B</span><span class="quiz-rep-texte">Un acompte de 30 %</span></button><button type="button" class="quiz-rep quiz-rep--c" data-lettre="C"><span class="quiz-lettre" aria-hidden="true">C</span><span class="quiz-rep-texte">La totalité du prix</span></button><button type="button" class="quiz-rep quiz-rep--d" data-lettre="D"><span class="quiz-lettre" aria-hidden="true">D</span><span class="quiz-rep-texte">Une poignée de main</span></button>
+        </div>
+        <div class="quiz-info" data-quiz-info hidden>
+          <p class="quiz-verdict" data-quiz-verdict></p>
+          <p class="quiz-explication">Un acompte de 30 % du forfait à la signature du contrat, le solde le jour J. Pour un mariage, on réserve souvent un à deux ans avant.</p>
+          <button type="button" class="bouton quiz-suite" data-quiz-suite>Voir mon score</button>
+        </div>
+      </div>
+      <div class="quiz-fin" data-quiz-fin hidden>
+        <p class="quiz-fin-sur">Votre score</p>
+        <p class="quiz-fin-score"><span data-quiz-total>0</span> / 4</p>
+        <p class="quiz-fin-message" data-quiz-message data-m4="Sans faute. Vous pourriez animer la soirée… mais laissez plutôt Spyder le faire." data-m23="Belle partie. Le soir venu, vos invités jouent par équipes, avec de vrais buzzers." data-m01="Vos invités feront mieux, avec 20 zapettes et Spyder au micro."></p>
+        <p class="quiz-fin-actions">
+          <a href="/contact?options=quiz#devis" class="bouton" data-libelle="Contact">Ajouter le quiz à mon devis</a>
+          <button type="button" class="bouton bouton--contour" data-quiz-rejouer>Rejouer</button>
+        </p>
+      </div>
+      <p class="quiz-repli">Le quiz se joue avec JavaScript. En bref : soirée jusque vers 4 h, 20 zapettes pour le quiz, plus de 500 vinyles au bar, 30 % d&#39;acompte pour réserver.</p>
+      <p class="visuellement-cache" role="status" aria-live="polite" data-quiz-annonce></p>
+    </div>
+    <div class="quiz-zapette" aria-hidden="true" data-superpose>
+      <span class="zap-ecran"></span>
+      <span class="zap-touche zap-touche--a" data-zap="A">A</span><span class="zap-touche zap-touche--b" data-zap="B">B</span><span class="zap-touche zap-touche--c" data-zap="C">C</span><span class="zap-touche zap-touche--d" data-zap="D">D</span>
+      <span class="zap-nom">SPYDER</span>
+    </div>
+  </div>
+</section>
+<section class="avis fond-ivoire" id="avis">
+  <div class="conteneur avis-grille">
+    <div class="avis-texte">
+      <p class="avis-etoiles" aria-hidden="true">★★★★★</p>
+      <h2 data-anime="lignes">43 avis, 4,9 sur 5</h2>
+      <p data-anime>Mariages, anniversaires et soirées, de 2019 à 2022, sur mariages.net, Google, Facebook et par courrier.</p>
+      <p class="avis-nav" data-anime>
+        <button type="button" class="bouton bouton--sombre" data-avis-suivant>Avis suivant</button>
+      </p>
+    </div>
+    <ol class="avis-pile" data-avis-pile data-anime aria-live="polite">
+      <li class="avis-carte" style="--n:0" data-superpose>
+        <blockquote><p>«&nbsp;Spyder a sauvé notre mariage&nbsp;»</p></blockquote>
+        <p class="avis-qui"><strong>Océane et Tristan</strong><span>Mariage, août 2021 · 5/5</span></p>
+      </li><li class="avis-carte" style="--n:1" data-superpose>
+        <blockquote><p>«&nbsp;Quiz et buzzer génial.&nbsp;»</p></blockquote>
+        <p class="avis-qui"><strong>Magali et Samuel</strong><span>Mariage, juin 2019 · 5/5</span></p>
+      </li><li class="avis-carte" style="--n:2" data-superpose>
+        <blockquote><p>«&nbsp;Tu nous as fait danser jusqu&#39;au bout de la nuit&nbsp;»</p></blockquote>
+        <p class="avis-qui"><strong>Charlène et Maxime</strong><span>Mariage, octobre 2022, mariages.net · 5/5</span></p>
+      </li><li class="avis-carte" style="--n:3" data-superpose>
+        <blockquote><p>«&nbsp;Une animation de fou !&nbsp;»</p></blockquote>
+        <p class="avis-qui"><strong>Kylie et Thomas</strong><span>Mariage, juillet 2022, mariages.net · 5/5</span></p>
+      </li><li class="avis-carte" style="--n:4" data-superpose>
+        <blockquote><p>«&nbsp;Tout simplement un sans faute.&nbsp;»</p></blockquote>
+        <p class="avis-qui"><strong>Émilie et Jonathan</strong><span>Mariage, avril 2019 · 5/5</span></p>
+      </li><li class="avis-carte" style="--n:5" data-superpose>
+        <blockquote><p>«&nbsp;Une fois de plus génial pour la deuxième année.&nbsp;»</p></blockquote>
+        <p class="avis-qui"><strong>Fête amicale de Neuillé-le-Lierre</strong><span>Juillet 2019 · 5/5</span></p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="feeling fond-cyan" id="feeling">
+  <div class="conteneur feeling-grille">
+    <figure class="media feeling-logo" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logo-feeling-1280.webp" srcset="/assets/images/logo-feeling-640.webp 640w, /assets/images/logo-feeling-1280.webp 1280w" sizes="240px" alt="Le Feeling, karaoké et discothèque" width="1280" height="753" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Spyder au Feeling</h2>
+      <p data-anime>Chaque jeudi et chaque vendredi dès 22 h, Spyder est aux platines du Feeling, karaoké et discothèque, 20 rue Jules Favre à Tours. Le meilleur moyen de l&#39;entendre avant votre soirée.</p>
+    </div>
+    <p class="feeling-action" data-anime><a class="bouton bouton--sombre" href="http://www.lefeelingkaraoke.fr" target="_blank" rel="noopener">Le site du Feeling<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+  </div>
+</section>
+<section class="sab fond-ivoire" id="sabprod">
+  <div class="conteneur sab-grille">
+    <div class="sab-photos" data-anime="cascade">
+      <figure class="media sab-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/prod-planches-1600.webp" srcset="/assets/images/prod-planches-800.webp 800w, /assets/images/prod-planches-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 22vw" alt="Planches apéro gravées au laser" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media sab-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/prod-verre-1600.webp" srcset="/assets/images/prod-verre-800.webp 800w, /assets/images/prod-verre-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 22vw" alt="Flûtes, verres et miroir gravés" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media sab-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/prod-mugs-1600.webp" srcset="/assets/images/prod-mugs-800.webp 800w, /assets/images/prod-mugs-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 22vw" alt="Mugs personnalisés" width="1600" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <div class="sab-texte">
+      <p class="sur">SabProd</p>
+      <h2 data-anime="lignes">Gravé par Sabine</h2>
+      <p data-anime>Planches apéro dès 6 €, coques 16 €, textile, verres, mugs, souvenirs de mariage : Sabine grave et floque, et propose une offre pour les associations de parents d&#39;élèves.</p>
+      <p data-anime><a href="/gravure" class="bouton bouton--sombre" data-libelle="Gravure">Voir les créations</a></p>
+    </div>
+  </div>
+</section>
+<section class="appel fond-nuit" id="appel">
+  <figure class="media appel-fond" data-grok data-etincelles="65x79" data-etincelles-mobile="67x80" style="--cadrage:50% 70%;--cadrage-mobile:50% 72%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-appel-mobile-640.webp 640w, /assets/images/grok/accueil-appel-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w, /assets/images/grok/accueil-appel-2560.webp 2560w" sizes="100vw" alt="Fin de soirée : confettis, fontaine d&#39;étincelles froides et brume" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <canvas class="etincelles etincelles--appel" data-audit-ignorer aria-hidden="true"></canvas>
+  <div class="conteneur appel-texte">
+    <h2 data-anime="lignes">Votre date est‑elle libre ?</h2>
+    <p data-anime>Dites-nous la date, le lieu et le nombre d&#39;invités : Spyder vous répond avec un devis gratuit.</p>
+    <p class="appel-actions" data-anime>
+      <a href="/contact#devis" class="bouton" data-libelle="Contact" data-survol="magnetique">Demander un devis</a>
+      <a class="bouton bouton--contour" href="tel:+33682172731">Appeler 06 82 17 27 31</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="Spyder Prod" width="218" height="32" loading="lazy">
+      <p>Tours et sa région</p>
+    </div>
+    <div>
+      <p><strong>Spyder, DJ et animations</strong></p>
+      <p><a href="tel:+33682172731">06 82 17 27 31</a><br><a class="courriel" href="mailto:contact@spyderprod.fr">contact@spyderprod.fr</a></p>
+      <p><strong>Sabine, gravure et flocage</strong></p>
+      <p><a href="tel:+33674173180">06 74 17 31 80</a><br><a class="courriel" href="mailto:contact@sabprod.fr">contact@sabprod.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/animations" data-libelle="Animations">Animations</a></li><li><a href="/gravure" data-libelle="Gravure">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Spyder</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/spyderprod/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.instagram.com/spyderprod_animdj" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.etsy.com/fr/shop/SabProd37" target="_blank" rel="noopener">Boutique SabProd sur Etsy<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p>
+    <p>Stéphane Borde · SIRET 510 361 645 00029</p>
+    <p>Maquette de démonstration : formulaires et quiz simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33682172731">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

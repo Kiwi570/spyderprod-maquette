@@ -1,0 +1,12 @@
+[
+  { "titre": "Porte-clés en bois", "variante": "À colorier", "ape": "2,00 €", "conseille": "3,00 €", "dessin": true, "image": "ape-porte-cles" },
+  { "titre": "Porte-clés en bois", "variante": "Sublimé en couleurs", "ape": "3,00 €", "conseille": "4,00 €", "dessin": true, "image": "ape-porte-cles-sublimes" },
+  { "titre": "Magnet en bois", "variante": "À colorier", "ape": "3,00 €", "conseille": "4,00 €", "dessin": true, "image": "ape-magnets" },
+  { "titre": "Magnet en bois", "variante": "Sublimé en couleurs", "ape": "4,00 €", "conseille": "5,00 €", "dessin": true, "image": null },
+  { "titre": "Dessous de verre en bois", "variante": "À colorier", "ape": "2,00 €", "conseille": "3,00 €", "dessin": true, "image": "ape-dessous-de-verre" },
+  { "titre": "Dessous de verre en bois", "variante": "Sublimé en couleurs", "ape": "3,00 €", "conseille": "4,00 €", "dessin": true, "image": null },
+  { "titre": "Clip à pain", "variante": "À colorier", "ape": "1,50 €", "conseille": "2,50 €", "dessin": false, "image": "ape-clips" },
+  { "titre": "Jeton de caddie", "variante": "", "ape": "1,50 €", "conseille": "2,50 €", "dessin": false, "image": "ape-jetons" },
+  { "titre": "Étui à lunettes en tissu", "variante": "", "ape": "3,00 €", "conseille": "4,00 €", "dessin": true, "image": "ape-etuis" },
+  { "titre": "Gant de cuisine", "variante": "", "ape": "5,00 €", "conseille": "7,00 €", "dessin": true, "image": "ape-gants" }
+]

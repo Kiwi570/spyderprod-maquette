@@ -1,0 +1,7 @@
+[
+  { "lieux": "Monnaie et Reugny", "jours": ["2026-11-28", "2026-11-29"], "libelle": "28 et 29 novembre" },
+  { "lieux": "Semblançay et Truyes", "jours": ["2026-12-05", "2026-12-12"], "libelle": "5 et 12 décembre" },
+  { "lieux": "Auzouer-en-Touraine", "jours": ["2026-12-13"], "libelle": "13 décembre" },
+  { "lieux": "Nazelles-Négron", "jours": ["2026-12-18"], "libelle": "18 décembre" },
+  { "lieux": "Montrésor", "jours": ["2026-12-20"], "libelle": "20 décembre" }
+]

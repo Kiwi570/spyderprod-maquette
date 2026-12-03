@@ -1,0 +1,13 @@
+[
+  { "titre": "Planches apéro", "texte": "Bois de bambou ou de hêtre, rondes, carrées ou rectangulaires, gravées au laser.", "prix": "Dès 6 €", "cat": "maison", "image": "prod-planches" },
+  { "titre": "Coques de téléphone", "texte": "Un visuel, un prénom ou une photo ; coque comprise.", "prix": "16 €", "cat": "cadeaux", "image": "prod-coques" },
+  { "titre": "Textile DTF et DTG", "texte": "T-shirts, sweats, vêtements de travail : impression colorée et résistante.", "prix": "Sur devis", "cat": "textile", "image": "prod-textile" },
+  { "titre": "Verres et miroirs", "texte": "Flûtes, verres à vin, chopes, miroirs : gravure fine ou flocage coloré.", "prix": "Sur devis", "cat": "mariage", "image": "prod-verre" },
+  { "titre": "Pour votre mariage", "texte": "Pelles à gâteau, petits pots, décorations de serviettes, éventails.", "prix": "Sur devis", "cat": "mariage", "image": "prod-mariage" },
+  { "titre": "Mugs", "texte": "Une photo, une illustration ou un prénom.", "prix": "Sur devis", "cat": "cadeaux", "image": "prod-mugs" },
+  { "titre": "Goodies", "texte": "Porte-clés, stylos en bambou, décapsuleurs en bois.", "prix": "Sur devis", "cat": "cadeaux", "image": "prod-goodies" },
+  { "titre": "Bijoux", "texte": "Boucles d'oreilles, pendentifs et bracelets gravés au laser.", "prix": "Sur devis", "cat": "cadeaux", "image": "prod-bijoux" },
+  { "titre": "Paniers ajourés", "texte": "Découpés au laser, à garnir pour un cadeau.", "prix": "Sur devis", "cat": "maison", "image": "prod-paniers" },
+  { "titre": "Créations en bois", "texte": "Horloges, lampes et décorations découpées au laser.", "prix": "Sur devis", "cat": "maison", "image": "prod-bois" },
+  { "titre": "Jeux de société", "texte": "Plateaux et jeux en bois gravé.", "prix": "Sur devis", "cat": "maison", "image": "prod-jeux" }
+]

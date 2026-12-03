@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Spyder Prod",
+  "description": "Animateur DJ à Tours et en Touraine depuis plus de 25 ans : mariages, anniversaires, soirées, photobooth, bar à vinyles, vidéo, jeux et location de matériel ; gravure et flocage avec SabProd.",
+  "url": "https://spyderprod-maquette.vercel.app/",
+  "telephone": "+33682172731",
+  "email": "contact@spyderprod.fr",
+  "areaServed": "Tours et sa région",
+  "founder": { "@type": "Person", "name": "Stéphane Borde" },
+  "sameAs": ["https://www.facebook.com/spyderprod/", "https://www.instagram.com/spyderprod_animdj"]
+}

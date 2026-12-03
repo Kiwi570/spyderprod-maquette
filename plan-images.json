@@ -1,0 +1,413 @@
+[
+ {
+  "source": "recu/grok/accueil-ouverture.jpg",
+  "source_mobile": "recu/grok/accueil-ouverture-mobile.jpg",
+  "nom": "grok/accueil-ouverture",
+  "role": "ouverture",
+  "page": "Accueil",
+  "emplacement": "ouverture plein écran, titre à gauche",
+  "priorite": "Indispensable",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "alt": "Piste de danse d'un mariage la nuit, faisceaux de lumière bleus et cyan dans la brume",
+  "consigne_scene": "A wedding reception dance floor at night seen from the back of the room: cyan and deep blue moving-head light beams fanning through haze above the floor, guests shown only as small dark backlit silhouettes dancing, two cold spark fountains glowing warm gold on the floor near the right edge",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/quiz-salle.jpg",
+  "nom": "grok/quiz-salle",
+  "role": "section-fond",
+  "page": "Accueil",
+  "emplacement": "fond du quiz, derrière l'écran (très atténué)",
+  "priorite": "Conseillée",
+  "zone_texte": "haut",
+  "alt": "Salle de réception dans la pénombre, invités de dos autour des tables",
+  "scene": "a dark wedding reception room seen from behind round tables with white linen, guests shown only from behind as soft blurred silhouettes seated at the tables, all turned toward a bright blank projection screen at the far wall, a soft projector beam crossing the haze from the back",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-appel.jpg",
+  "source_mobile": "recu/grok/accueil-appel-mobile.jpg",
+  "nom": "grok/accueil-appel",
+  "role": "section-fond",
+  "page": "Accueil",
+  "emplacement": "fond de l'appel final",
+  "priorite": "Indispensable",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "alt": "Fin de soirée : confettis sur le parquet, fontaine d'étincelles froides et brume",
+  "scene": "the end of a wedding party on an empty polished wooden dance floor: scattered confetti, one cold spark fountain still glowing gold, low heavy fog on the floor, cyan light beams in the haze above, upper half of the frame dark and calm",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/mariages-ouverture.jpg",
+  "source_mobile": "recu/grok/mariages-ouverture-mobile.jpg",
+  "nom": "grok/mariages-ouverture",
+  "role": "ouverture",
+  "page": "Mariages",
+  "emplacement": "bande panoramique sous le titre",
+  "priorite": "Indispensable",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "alt": "Salle de mariage à l'heure bleue, longues tables dressées, guirlandes lumineuses et piste prête",
+  "consigne_scene": "A rural wedding reception hall at blue hour just before the guests arrive: long tables with white linen and candles, warm string lights under exposed oak beams, an empty dance floor at the far end lit by cyan beams in light haze, tall windows showing deep blue dusk, nobody in the frame",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/mariages-bal.jpg",
+  "nom": "grok/mariages-bal",
+  "role": "section-fond",
+  "page": "Mariages",
+  "emplacement": "fond de la nuit heure par heure",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "alt": "Premier slow des mariés dans la fumée lourde, vus de dos",
+  "scene": "a newly married couple seen from behind, slow dancing alone in the middle of the dance floor, ankle-deep heavy white low fog covering the wooden floor, a single warm spotlight from above and cyan beams in the background haze, guests as distant soft silhouettes",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/animations-ouverture.jpg",
+  "source_mobile": "recu/grok/animations-ouverture-mobile.jpg",
+  "nom": "grok/animations-ouverture",
+  "role": "ouverture",
+  "page": "Animations",
+  "emplacement": "image de l'ouverture, à droite de l'index des animations",
+  "priorite": "Indispensable",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "alt": "Faisceaux de lyres, laser et étincelles froides sur une piste vide",
+  "consigne_scene": "An empty dance floor during a light show: moving-head beams and thin laser lines crossing the haze in cyan and blue, two cold spark fountains on the floor glowing warm gold, a light truss in silhouette above, nobody in the frame",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/animations-vinyles.jpg",
+  "nom": "grok/animations-vinyles",
+  "role": "carte-service",
+  "page": "Animations",
+  "emplacement": "bar à vinyles",
+  "priorite": "Indispensable",
+  "alt": "Bacs en bois remplis de vinyles sous des guirlandes lumineuses",
+  "scene": "two wooden crates packed with vinyl records in plain sleeves on a draped table at a wedding evening, a hand-free record player spinning a black record beside them, warm string lights and cyan glow in the background bokeh",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/animations-video.jpg",
+  "nom": "grok/animations-video",
+  "role": "carte-service",
+  "page": "Animations",
+  "emplacement": "vidéaste",
+  "priorite": "Conseillée",
+  "alt": "Caméra sur stabilisateur filmant la piste de danse",
+  "scene": "a small cinema camera on a handheld gimbal in the foreground, out-of-focus dancing silhouettes and warm and cyan lights behind, shallow depth of field, hands out of frame",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/animations-location.jpg",
+  "nom": "grok/animations-location",
+  "role": "carte-service",
+  "page": "Animations",
+  "emplacement": "location de matériel",
+  "priorite": "Conseillée",
+  "alt": "Enceintes, caisson et pont lumière installés dans une salle vide",
+  "scene": "a compact professional sound system set up in an empty village function hall in the afternoon: two black speakers on stands, one subwoofer, a small aluminium light truss with four lights, cables neatly coiled, all with no visible brands",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/sabprod-atelier.jpg",
+  "nom": "grok/sabprod-atelier",
+  "role": "section-fond",
+  "page": "Gravure & flocage",
+  "emplacement": "fond de la section atelier et marchés",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "alt": "Atelier de gravure : planche de bois gravée au laser, fine fumée et chutes de bois",
+  "scene": "close-up of a light wooden board on a workbench being engraved by a thin bright laser point, a delicate wisp of smoke, small offcuts of birch plywood and a few blank wooden coasters around, warm workshop light and a soft cyan reflection",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "source_mobile": "recu/grok/contact-ouverture-mobile.jpg",
+  "nom": "grok/contact-ouverture",
+  "role": "ouverture",
+  "page": "Contact",
+  "emplacement": "image de l'ouverture",
+  "priorite": "Indispensable",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "alt": "Carnet ouvert, casque de DJ et stylo sur une table en bois au crépuscule",
+  "consigne_scene": "An open blank notebook with empty pages, a pair of closed-back headphones and a pen on an oak table at dusk, a warm desk lamp and soft cyan light from a window, calm preparation mood, nobody in the frame",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "page": "404",
+  "emplacement": "image de la page introuvable",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "alt": "Piste vide après la fête, un pied de micro seul dans la lumière",
+  "scene": "an empty wooden dance floor after the party, a single microphone stand left alone in a pool of fading cyan light, a few confetti, haze, nobody",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/spyderprod24-2.jpg",
+  "nom": "piste",
+  "role": "galerie",
+  "alt": "Invités qui dansent sous les lyres pendant une soirée animée par Spyder",
+  "beaute": 3,
+  "cadrage": [
+   55,
+   45
+  ]
+ },
+ {
+  "source": "recu/site/spyderprod.jpg",
+  "nom": "salle-violette",
+  "role": "carte-service",
+  "alt": "Salle de réception éclairée en violet par Spyder, tables dressées",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/photobooth-bar-vyniles.jpg",
+  "nom": "stephane-sabine",
+  "role": "portrait",
+  "alt": "Stéphane, alias Spyder, et Sabine",
+  "beaute": 3,
+  "cadrage": [
+   33,
+   45
+  ]
+ },
+ {
+  "source": "recu/site/photobooth-bar-vyniles-2.jpg",
+  "nom": "regie",
+  "role": "carte-service",
+  "alt": "Spyder aux platines, la piste en face",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/jeux.jpg",
+  "nom": "quiz-invites",
+  "role": "carte-service",
+  "alt": "Invités d'un mariage qui jouent au quiz, zapette en main",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/jeux-2.jpg",
+  "nom": "quiz-invitees",
+  "role": "carte-service",
+  "alt": "Invitées qui réagissent à une question du quiz",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/maxresdefault.webp",
+  "nom": "maries-micro",
+  "role": "vignette",
+  "alt": "Les mariés au micro pendant la soirée",
+  "beaute": 2
+ },
+ {
+  "source": "recu/site/maxresdefault-2.webp",
+  "nom": "etincelles-salle",
+  "role": "vignette",
+  "alt": "Fontaines d'étincelles froides de part et d'autre des mariés",
+  "beaute": 2
+ },
+ {
+  "source": "recu/site/materiel-4.jpg",
+  "nom": "machines-etincelles",
+  "role": "vignette",
+  "alt": "Deux machines à étincelles froides en marche",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/spybox-salle.jpg",
+  "nom": "spybox",
+  "role": "carte-service",
+  "alt": "Le photobooth SpyBox, cadre en bois, installé dans une salle de mariage",
+  "beaute": 3,
+  "cadrage": [
+   45,
+   45
+  ]
+ },
+ {
+  "source": "recu/site/spybox-ecran.jpg",
+  "nom": "spybox-ecran",
+  "role": "vignette",
+  "alt": "Écran d'accueil du photobooth personnalisé au nom des mariés",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/article-nouvelle-republique.jpg",
+  "nom": "sabine-marche",
+  "role": "carte-service",
+  "alt": "Sabine sur son stand de marché, créations en bois gravé",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits.png",
+  "nom": "prod-textile",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Sweats et t-shirts floqués en DTF",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-2.png",
+  "nom": "prod-coques",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Coques de téléphone personnalisées avec photos",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-3.png",
+  "nom": "prod-bois",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Horloge, lampe et créations en bois découpé au laser",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/partir-6.png",
+  "nom": "prod-planches",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Planches apéro en bois gravées au laser",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/produits-4.png",
+  "nom": "prod-bijoux",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Boucles d'oreilles en bois, bracelet et pendentifs gravés",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-5.png",
+  "nom": "prod-paniers",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Paniers en bois ajouré avec rubans",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-6.png",
+  "nom": "prod-verre",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Flûtes, verres et miroir gravés",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-7.png",
+  "nom": "prod-jeux",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Jeux de société en bois gravé",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-8.png",
+  "nom": "prod-goodies",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Porte-clés, stylos en bambou et décapsuleurs gravés",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-9.png",
+  "nom": "prod-mariage",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Pelle à gâteau, petits pots et éventail gravés pour un mariage",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/produits-10.png",
+  "nom": "prod-mugs",
+  "role": "produit",
+  "ratio": "1:1",
+  "alt": "Mugs personnalisés avec illustrations et prénoms",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/colorier-prix-ape-2-3.png",
+  "nom": "ape-porte-cles",
+  "role": "produit",
+  "alt": "Porte-clés en bois à colorier",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/colorier-prix-ape-3-2.png",
+  "nom": "ape-magnets",
+  "role": "produit",
+  "alt": "Magnets en bois à colorier",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/colorier-prix-ape-2-4.png",
+  "nom": "ape-dessous-de-verre",
+  "role": "produit",
+  "alt": "Dessous de verre en bois à colorier",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/prix-ape-5-00-2.png",
+  "nom": "ape-clips",
+  "role": "produit",
+  "alt": "Clips à pain en bois en forme d'animaux",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/prix-ape-5-00-4.png",
+  "nom": "ape-jetons",
+  "role": "produit",
+  "alt": "Jetons de caddie personnalisés",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/prix-ape-5-00-3.png",
+  "nom": "ape-etuis",
+  "role": "produit",
+  "alt": "Étuis à lunettes en tissu imprimé",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/prix-ape-5-00.png",
+  "nom": "ape-gants",
+  "role": "produit",
+  "alt": "Gants de cuisine imprimés",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/colorier-prix-ape-2-2.png",
+  "nom": "ape-porte-cles-sublimes",
+  "role": "produit",
+  "alt": "Porte-clés en bois sublimés en couleurs",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/logo-clair.png",
+  "nom": "logo-feeling",
+  "role": "logo-client",
+  "alt": "Le Feeling, karaoké et discothèque",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/logo-2.png",
+  "nom": "logo-sabprod",
+  "role": "logo-client",
+  "alt": "SabProd",
+  "beaute": 3
+ },
+ {
+  "source": "recu/marque/logo-clair.svg",
+  "nom": "logo-clair",
+  "role": "logo",
+  "alt": "Spyder Prod"
+ }
+]

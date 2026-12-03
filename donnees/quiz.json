@@ -1,0 +1,14 @@
+[
+  { "q": "À quelle heure se termine une soirée animée par Spyder ?",
+    "r": ["1 h, pile", "Vers 4 h", "À midi, au brunch", "Quand le DJ s'endort"], "bonne": 1,
+    "info": "Vers 4 h pour le forfait standard. Une à deux heures de plus si c'est prévu au contrat, et jusqu'à 5 ou 6 h si plus de dix personnes dansent encore, avec votre accord." },
+  { "q": "Avec combien de zapettes vos invités jouent-ils au quiz ?",
+    "r": ["4", "12", "20", "Une par table"], "bonne": 2,
+    "info": "20 zapettes sans fil : on joue en équipe, en duo ou en solo, en répondant A, B, C ou D, ou au buzzer, sur grand écran. Le vidéoprojecteur est fourni." },
+  { "q": "Combien de disques attendent dans les bacs du bar à vinyles ?",
+    "r": ["Une cinquantaine", "150", "Plus de 500", "Un seul, rayé"], "bonne": 2,
+    "info": "Plus de 500 disques 33 et 45 tours : rock, disco, variété française, pop, funk. Chacun choisit le sien, Spyder le fait tourner. Dès 250 €." },
+  { "q": "Qu'est-ce qui réserve votre date ?",
+    "r": ["Un coup de fil", "Un acompte de 30 %", "La totalité du prix", "Une poignée de main"], "bonne": 1,
+    "info": "Un acompte de 30 % du forfait à la signature du contrat, le solde le jour J. Pour un mariage, on réserve souvent un à deux ans avant." }
+]

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mariages : Spyder Prod, DJ à Tours</title>
+<meta name="description" content="Une soirée de mariage préparée ensemble, du vin d&#39;honneur au dernier slow : déroulé, jeux, réservation et questions fréquentes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://spyderprod-maquette.vercel.app/mariages">
+<style>:root{--fond:#070B1F;--texte:#EEF1F8;--voile-fond:#070B1F;--ouverture-fond:#070B1F;--menu-fond:#070B1F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-large.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#070B1F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spyder Prod">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Mariages : Spyder Prod, DJ à Tours">
+<meta property="og:description" content="Une soirée de mariage préparée ensemble, du vin d&#39;honneur au dernier slow : déroulé, jeux, réservation et questions fréquentes.">
+<meta property="og:url" content="https://spyderprod-maquette.vercel.app/mariages">
+<meta property="og:image" content="https://spyderprod-maquette.vercel.app/assets/partage/mariages-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Salle de mariage à l&#39;heure bleue, piste prête">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Spyder Prod","description":"Animateur DJ à Tours et en Touraine depuis plus de 25 ans : mariages, anniversaires, soirées, photobooth, bar à vinyles, vidéo, jeux et location de matériel ; gravure et flocage avec SabProd.","url":"https://spyderprod-maquette.vercel.app/","telephone":"+33682172731","email":"contact@spyderprod.fr","areaServed":"Tours et sa région","founder":{"@type":"Person","name":"Stéphane Borde"},"sameAs":["https://www.facebook.com/spyderprod/","https://www.instagram.com/spyderprod_animdj"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="218" height="32"><span data-voile-libelle>Mariages</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-etincelle" aria-hidden="true"></span>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="326" height="48" data-ouverture-objet>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Animateur DJ · Tours</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Spyder Prod" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="163" height="24">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/mariages" data-libelle="Mariages" aria-current="page">Mariages</a></li><li><a href="/animations" data-libelle="Animations">Animations</a></li><li><a href="/gravure" data-libelle="Gravure">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/mariages" class="menu-lien" data-libelle="Mariages" aria-current="page">Mariages</a></li><li style="--i:2"><a href="/animations" class="menu-lien" data-libelle="Animations">Animations</a></li><li style="--i:3"><a href="/gravure" class="menu-lien" data-libelle="Gravure">Gravure</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33682172731">Appeler 06 82 17 27 31</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv--bande ecran" id="debut">
+  <div class="ouv-texte conteneur bande-texte">
+    <div>
+      <p class="sur ouv-anim masque-ecran-tres-bas" data-anime="gsap">Mariages</p>
+      <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-masque"><span class="ouv-ligne">Du vin d&#39;honneur</span></span> <span class="ouv-masque"><span class="ouv-ligne">au dernier slow</span></span></h1>
+    </div>
+    <div class="bande-cote">
+      <p class="ouv-intro ouv-anim masque-ecran-bas" data-anime="gsap">Une soirée préparée ensemble, menée au micro et aux platines par Spyder.</p>
+      <p class="ouv-actions ouv-anim" data-anime="gsap"><a href="/contact?sujet=mariage#devis" class="bouton" data-libelle="Contact" data-action-principale>Vérifier ma date</a></p>
+      <p class="ouv-info ouv-anim" data-info-cle data-anime="gsap"><span class="point-vif" aria-hidden="true"></span>Pour un mariage, on réserve souvent 1 à 2 ans avant</p>
+    </div>
+  </div>
+  <div class="conteneur bande-cadre">
+    <figure class="media bande-media" data-grok data-iris-centre data-fx="zoom" data-fx-force="12" style="--cadrage:50% 62%;--cadrage-mobile:50% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/mariages-ouverture-mobile-640.webp 640w, /assets/images/grok/mariages-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 1300px) 100vw, 1240px">
+    <img src="/assets/images/grok/mariages-ouverture-1280.webp" srcset="/assets/images/grok/mariages-ouverture-640.webp 640w, /assets/images/grok/mariages-ouverture-1280.webp 1280w, /assets/images/grok/mariages-ouverture-1920.webp 1920w" sizes="(max-width: 1300px) 100vw, 1240px" alt="Salle de mariage à l&#39;heure bleue, tables dressées et piste prête" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="prep fond-ivoire bloc-page" id="preparation">
+  <div class="conteneur prep-grille">
+    <div class="prep-texte">
+      <h2 data-anime="lignes">On prépare tout ensemble</h2>
+      <p data-anime>Un rendez-vous de préparation pour caler le déroulé, les jeux et la musique. Spyder vous demande une courte playlist, et trois titres qui comptent.</p>
+      <ol class="titres-cles" data-anime="cascade">
+        <li><span class="disque" aria-hidden="true"></span><span>L&#39;entrée des mariés</span></li>
+        <li><span class="disque" aria-hidden="true"></span><span>Le gâteau</span></li>
+        <li><span class="disque" aria-hidden="true"></span><span>La première danse</span></li>
+      </ol>
+      <p data-anime>Les demandes de vos invités passent au bon moment ; le reste, Spyder le lit sur la piste.</p>
+    </div>
+    <figure class="media prep-media" data-anime="rideau" style="--cadrage:55% 45%">
+  <picture>
+    <img src="/assets/images/regie-1168.webp" srcset="/assets/images/regie-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 44vw" alt="Spyder aux platines, la piste en face" width="1168" height="730" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="nuit fond-nuit bloc-page" id="deroule">
+  <div class="conteneur nuit-grille">
+    <div class="nuit-cote">
+      <div class="nuit-collant">
+        <h2 data-anime="lignes">La soirée, moment par moment</h2>
+        <p data-anime>Le fil d&#39;une soirée de mariage avec Spyder. Tout se règle avec vous au rendez-vous de préparation.</p>
+        <figure class="media nuit-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/mariages-bal-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 42vw">
+    <img src="/assets/images/grok/mariages-bal-1280.webp" srcset="/assets/images/grok/mariages-bal-640.webp 640w, /assets/images/grok/mariages-bal-1280.webp 1280w, /assets/images/grok/mariages-bal-1920.webp 1920w, /assets/images/grok/mariages-bal-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 42vw" alt="Les mariés dansent leur premier slow dans la fumée lourde" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      </div>
+    </div>
+    <div class="nuit-piste">
+    <svg class="nuit-fil" viewBox="0 0 4 100" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-visuel><path d="M2 0 V100" vector-effect="non-scaling-stroke"/></svg>
+    <ol class="nuit-liste">
+      <li class="nuit-etape" data-anime style="--delai:0ms">
+        <p class="nuit-moment">Vin d&#39;honneur</p>
+        <h3>La SpyBox s&#39;allume</h3>
+        <p>Le photobooth est en service dès le vin d&#39;honneur, jusqu&#39;en fin de soirée.</p>
+      </li><li class="nuit-etape" data-anime style="--delai:60ms">
+        <p class="nuit-moment">Entrée des mariés</p>
+        <h3>Votre titre, votre entrée</h3>
+        <p>Sur la chanson choisie ensemble, au micro de Spyder.</p>
+      </li><li class="nuit-etape" data-anime style="--delai:0ms">
+        <p class="nuit-moment">Repas</p>
+        <h3>Deux ou trois jeux, si vous le voulez</h3>
+        <p>Quiz à 20 zapettes, Les 12 mois, Elle et lui, diaporama ou surprise d&#39;amis : on choisit ensemble.</p>
+      </li><li class="nuit-etape" data-anime style="--delai:60ms">
+        <p class="nuit-moment">Le gâteau</p>
+        <h3>Le moment du gâteau</h3>
+        <p>Sur votre titre, et si vous le souhaitez, sous les étincelles froides.</p>
+      </li><li class="nuit-etape" data-anime style="--delai:0ms">
+        <p class="nuit-moment">Ouverture du bal</p>
+        <h3>La première danse</h3>
+        <p>Dans la fumée lourde, si vous voulez ce nuage au ras du parquet.</p>
+      </li><li class="nuit-etape" data-anime style="--delai:60ms">
+        <p class="nuit-moment">La piste</p>
+        <h3>Spyder lit la piste</h3>
+        <p>Lyres, laser, demandes des invités : la musique suit ceux qui dansent.</p>
+      </li><li class="nuit-etape" data-anime style="--delai:0ms">
+        <p class="nuit-moment">Vers 4 h</p>
+        <h3>La fin… ou pas</h3>
+        <p>Fin du forfait standard vers 4 h ; une à deux heures de plus si c&#39;est prévu au contrat, jusqu&#39;à 5 ou 6 h si plus de dix personnes dansent encore.</p>
+      </li>
+    </ol>
+    </div>
+  </div>
+</section>
+<section class="reserver fond-ivoire bloc-page" id="reserver">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Réserver sans mauvaise surprise</h2>
+    <ul class="garanties" data-anime="cascade">
+      <li><strong class="garantie-gros">30 %</strong><h3>30 % d&#39;acompte</h3><p>À la signature, sur le forfait (les options peuvent s&#39;ajouter plus tard). Le solde se règle le jour J.</p></li>
+      <li><strong class="garantie-gros" aria-hidden="true">↺</strong><h3>Un remplaçant prévu</h3><p>Si Spyder a un imprévu, un prestataire le remplace sans surcoût.</p></li>
+      <li><strong class="garantie-gros">150</strong><h3>Du matériel de secours</h3><p>Une enceinte couvre à elle seule environ 150 personnes ; clé USB et PC de secours pour la musique et la lumière.</p></li>
+      <li><strong class="garantie-gros" aria-hidden="true">✓</strong><h3>Déclaré et assuré</h3><p>Entrepreneur déclaré, assuré, avec du matériel professionnel.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="faq fond-nuit bloc-page" id="questions">
+  <div class="conteneur faq-grille">
+    <h2 data-anime="lignes">Vos questions</h2>
+    <div class="faq-liste" data-anime="cascade">
+      <details class="faq-item"><summary>Quand faut-il réserver ?</summary><p>Le plus tôt possible : pour un mariage, souvent un à deux ans avant, avec un rendez-vous de préparation. Une réservation 48 h avant reste parfois possible si Spyder est libre.</p></details><details class="faq-item"><summary>Comment réserver et régler ?</summary><p>Un acompte de 30 % du forfait (hors options, qui peuvent s&#39;ajouter plus tard) à la signature du contrat. Le solde se règle au plus tard le jour J, par chèque, virement ou espèces.</p></details><details class="faq-item"><summary>L&#39;acompte est-il remboursable ?</summary><p>Non, passé le délai de rétractation de 14 jours, sauf maladie grave ou décès. Si Spyder a un imprévu, il vous fournit un prestataire de remplacement sans surcoût.</p></details><details class="faq-item"><summary>À quelle heure se termine la soirée ?</summary><p>Vers 4 h pour le forfait standard. Une à deux heures de plus si c&#39;est écrit au contrat. Sur place, si plus de dix personnes sont sur la piste, Spyder peut continuer jusqu&#39;à 5 ou 6 h avec l&#39;accord de l&#39;organisateur.</p></details><details class="faq-item"><summary>Qui choisit la musique ?</summary><p>Vous donnez une courte playlist, avec le titre de l&#39;entrée, du gâteau et de la première danse. Spyder joue les demandes de vos invités au bon moment et mène la piste avec des titres qui font danser.</p></details><details class="faq-item"><summary>Proposez-vous du karaoké ?</summary><p>Oui, avec un large catalogue. Il faut un vidéoprojecteur et un écran ; souvent, les mariés font choisir les chansons table par table.</p></details><details class="faq-item"><summary>Et si le matériel tombe en panne ?</summary><p>Les enceintes sont amplifiées : une seule couvre environ 150 personnes. Le contrôleur a deux ports USB pour une clé de secours, et un PC de secours reprend la lumière.</p></details><details class="faq-item"><summary>Pourquoi certains DJ sont-ils moins chers ?</summary><p>Spyder est déclaré, assuré, et travaille avec du matériel professionnel. Un DJ non déclaré peut annuler au dernier moment et vous exposer en cas de contrôle, d&#39;incident ou d&#39;accident.</p></details>
+    </div>
+  </div>
+</section>
+<section class="fin-bande fond-cyan" id="date">
+  <div class="conteneur">
+    <div>
+      <h2 data-anime="lignes">Votre date est‑elle libre ?</h2>
+      <p data-anime>Donnez la date et le lieu : Spyder vous répond.</p>
+    </div>
+    <p data-anime><a href="/contact?sujet=mariage#devis" class="bouton bouton--sombre" data-libelle="Contact">Demander ma date</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="Spyder Prod" width="218" height="32" loading="lazy">
+      <p>Tours et sa région</p>
+    </div>
+    <div>
+      <p><strong>Spyder, DJ et animations</strong></p>
+      <p><a href="tel:+33682172731">06 82 17 27 31</a><br><a class="courriel" href="mailto:contact@spyderprod.fr">contact@spyderprod.fr</a></p>
+      <p><strong>Sabine, gravure et flocage</strong></p>
+      <p><a href="tel:+33674173180">06 74 17 31 80</a><br><a class="courriel" href="mailto:contact@sabprod.fr">contact@sabprod.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/mariages" data-libelle="Mariages" aria-current="page">Mariages</a></li><li><a href="/animations" data-libelle="Animations">Animations</a></li><li><a href="/gravure" data-libelle="Gravure">Gravure</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Spyder</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/spyderprod/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.instagram.com/spyderprod_animdj" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.etsy.com/fr/shop/SabProd37" target="_blank" rel="noopener">Boutique SabProd sur Etsy<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p>
+    <p>Stéphane Borde · SIRET 510 361 645 00029</p>
+    <p>Maquette de démonstration : formulaires et quiz simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33682172731">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

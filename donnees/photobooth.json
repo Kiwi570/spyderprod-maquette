@@ -1,0 +1,22 @@
+{
+  "formules": [
+    { "prix": "149 €", "titre": "Photos digitales illimitées", "texte": "Toutes les photos sur un serveur partagé." },
+    { "prix": "249 €", "titre": "Tirages instantanés", "texte": "150 tirages 10 × 15 ; 150 de plus pour 50 €." },
+    { "prix": "99 €", "titre": "Livre d'or vidéo", "texte": "Vos invités enregistrent un court message ; vous recevez les vidéos brutes par un lien." }
+  ],
+  "options": [
+    { "prix": "49 €", "titre": "Montage de toutes les vidéos, livré sous 8 jours" },
+    { "prix": "25 €", "titre": "Cadre et contour photo personnalisés" },
+    { "prix": "15 €", "titre": "Installation avec un fond au choix" },
+    { "prix": "15 €", "titre": "Accessoires" }
+  ],
+  "inclus": [
+    "Photos digitales illimitées",
+    "Votre texte en surimpression, à choisir dans le catalogue",
+    "1 à 4 poses par tirage 10 × 15, impression rapide",
+    "Couleur, sépia ou noir et blanc",
+    "Photos et vidéos à télécharger par un lien",
+    "Assistance sur place ou à distance toute la soirée",
+    "En service du vin d'honneur jusqu'en fin de soirée"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "nom": "Spyder Prod",
+  "adresse": "https://spyderprod-maquette.vercel.app",
+  "siteActuel": "www.spyderprod.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "mariages", "animations", "gravure", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "devis" },
+  "couleurs": { "fond": "#070B1F", "texte": "#EEF1F8", "voile": "#070B1F", "theme": "#070B1F", "ouverture": "#070B1F", "menu": "#070B1F" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "06 82 17 27 31", "telephoneLien": "+33682172731", "email": "contact@spyderprod.fr", "adresse": "Tours et sa région" },
+  "polices": ["/assets/fonts/archivo-large.woff2", "/assets/fonts/manrope.woff2"],
+  "imagePartage": "accueil-ouverture-1280.webp",
+  "curseur": false
+}

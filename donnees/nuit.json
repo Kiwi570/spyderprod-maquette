@@ -1,0 +1,9 @@
+[
+  { "moment": "Vin d'honneur", "titre": "La SpyBox s'allume", "texte": "Le photobooth est en service dès le vin d'honneur, jusqu'en fin de soirée." },
+  { "moment": "Entrée des mariés", "titre": "Votre titre, votre entrée", "texte": "Sur la chanson choisie ensemble, au micro de Spyder." },
+  { "moment": "Repas", "titre": "Deux ou trois jeux, si vous le voulez", "texte": "Quiz à 20 zapettes, Les 12 mois, Elle et lui, diaporama ou surprise d'amis : on choisit ensemble." },
+  { "moment": "Le gâteau", "titre": "Le moment du gâteau", "texte": "Sur votre titre, et si vous le souhaitez, sous les étincelles froides." },
+  { "moment": "Ouverture du bal", "titre": "La première danse", "texte": "Dans la fumée lourde, si vous voulez ce nuage au ras du parquet." },
+  { "moment": "La piste", "titre": "Spyder lit la piste", "texte": "Lyres, laser, demandes des invités : la musique suit ceux qui dansent." },
+  { "moment": "Vers 4 h", "titre": "La fin… ou pas", "texte": "Fin du forfait standard vers 4 h ; une à deux heures de plus si c'est prévu au contrat, jusqu'à 5 ou 6 h si plus de dix personnes dansent encore." }
+]
